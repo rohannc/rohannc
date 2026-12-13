@@ -69,10 +69,13 @@ def featured_projects(repositories):
         stars = repo["stargazers_count"]
         if stars:
             metadata.append(f"{stars} {'star' if stars == 1 else 'stars'}")
-        entry = f'<h3 align="center">{repo_link(repo, title)}</h3>\n<p align="center">{safe_text(description)}'
+        entry = (
+            f'<h3 align="center">{repo_link(repo, title)}</h3>\n'
+            f'<p align="center">{safe_text(description)}</p>'
+        )
         if metadata:
-            entry += "<br>" + " · ".join(metadata)
-        rows.append(entry + "</p>")
+            entry += '\n<p align="center">' + " · ".join(metadata) + "</p>"
+        rows.append(entry)
     return "\n\n".join(rows)
 
 
@@ -88,9 +91,11 @@ def recent_work(repositories):
         pushed = datetime.fromisoformat(repo["pushed_at"]).date().isoformat()
         details = [f"<code>{safe_text(repo['language'])}</code>"] if repo["language"] else []
         details.append(f"pushed {pushed}")
-        rows.append(f"<strong>{repo_link(repo, repo['name'])}</strong> · {' · '.join(details)}")
-    content = "<br>\n".join(rows) or "No recent public repositories to show."
-    return f'<p align="center">\n{content}\n</p>'
+        rows.append(
+            f'<p align="center"><strong>{repo_link(repo, repo["name"])}</strong><br>'
+            f'{" · ".join(details)}</p>'
+        )
+    return "\n\n".join(rows) or '<p align="center">No recent public repositories to show.</p>'
 
 
 def replace_block(readme, name, content):

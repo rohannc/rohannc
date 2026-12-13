@@ -6,7 +6,7 @@
   </picture>
 </h1>
 
-<p align="center"><strong>Full-stack development · Applied machine learning · Competitive programming</strong></p>
+<h3 align="center">Full-stack development · Applied machine learning · Competitive programming</h3>
 <p align="center">MCA, Jadavpur University · CGPA 8.70 · Kolkata, India</p>
 <p align="center">
   <a href="https://www.linkedin.com/in/rohannc"><img src="./assets/badge-linkedin.svg" alt="LinkedIn" height="34"></a>
@@ -19,74 +19,102 @@
 <!-- featured:start -->
 
 <h3 align="center"><a href="https://github.com/rohannc/FinalYearProject_DeepFakeImageDetection">Deepfake Image Detection</a></h3>
-<p align="center">My final-year project, combining a web interface with Python-based image detection.<br><code>HTML</code></p>
+<p align="center">My final-year project, combining a web interface with Python-based image detection.</p>
+<p align="center"><code>HTML</code></p>
 
 <h3 align="center"><a href="https://github.com/rohannc/CardiovascularDiseaseAPI">Cardiovascular Disease API</a></h3>
-<p align="center">A Flask API that serves predictions from a cardiovascular disease model.<br><code>Jupyter Notebook</code></p>
+<p align="center">A Flask API that serves predictions from a cardiovascular disease model.</p>
+<p align="center"><code>Jupyter Notebook</code></p>
 
 <h3 align="center"><a href="https://github.com/rohannc/Binary-Hackathon-2025">The Eleven</a></h3>
-<p align="center">Our Binary Hackathon project uses cricket statistics and Gemma to calculate player credits for a fantasy cricket app, served through Flask.<br><code>HTML</code></p>
+<p align="center">Our Binary Hackathon project uses cricket statistics and Gemma to calculate player credits for a fantasy cricket app, served through Flask.</p>
+<p align="center"><code>HTML</code></p>
 
 <!-- featured:end -->
+
+<h2 align="center">⚙️ &nbsp;Technical toolkit</h2>
+
+<h3 align="center">Languages</h3>
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" width="38" height="38" alt="Python" title="Python">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/java/java-original.svg" width="38" height="38" alt="Java" title="Java">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/c/c-original.svg" width="38" height="38" alt="C" title="C">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/cplusplus/cplusplus-original.svg" width="38" height="38" alt="C++" title="C++">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg" width="38" height="38" alt="JavaScript" title="JavaScript">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/kotlin/kotlin-original.svg" width="38" height="38" alt="Kotlin" title="Kotlin">
+</p>
+
+<p align="center">Python · Java · C · C++ · JavaScript · Kotlin</p>
+
+<h3 align="center">Web &amp; APIs</h3>
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vuejs/vuejs-original.svg" width="38" height="38" alt="Vue" title="Vue">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" width="38" height="38" alt="React" title="React">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/html5/html5-original.svg" width="38" height="38" alt="HTML" title="HTML">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/css3/css3-original.svg" width="38" height="38" alt="CSS" title="CSS">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/tailwindcss/tailwindcss-original.svg" width="38" height="38" alt="Tailwind CSS" title="Tailwind CSS">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/flask/flask-original.svg" width="38" height="38" alt="Flask" title="Flask">
+  &nbsp;&nbsp;
+  <img src="./assets/toolkit-rest.svg" width="38" height="38" alt="REST" title="REST">
+</p>
+
+<p align="center">Vue · React · HTML · CSS · Tailwind CSS · Flask · REST</p>
+
+<h3 align="center">Machine learning &amp; data</h3>
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pandas/pandas-original.svg" width="38" height="38" alt="pandas" title="pandas">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/numpy/numpy-original.svg" width="38" height="38" alt="NumPy" title="NumPy">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/scikitlearn/scikitlearn-original.svg" width="38" height="38" alt="scikit-learn" title="scikit-learn">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/jupyter/jupyter-original.svg" width="38" height="38" alt="Jupyter" title="Jupyter">
+</p>
+
+<p align="center">pandas · NumPy · scikit-learn · Jupyter</p>
+
+<h3 align="center">Databases &amp; tools</h3>
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/mysql/mysql-original.svg" width="38" height="38" alt="MySQL" title="MySQL">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg" width="38" height="38" alt="PostgreSQL" title="PostgreSQL">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" width="38" height="38" alt="Git" title="Git">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vscode/vscode-original.svg" width="38" height="38" alt="VS Code" title="VS Code">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postman/postman-original.svg" width="38" height="38" alt="Postman" title="Postman">
+</p>
+
+<p align="center">MySQL · PostgreSQL · Git · VS Code · Postman</p>
 
 <h2 align="center">↗ &nbsp;Recently pushed</h2>
 
 <!-- recent-work:start -->
 
-<p align="center">
-<strong><a href="https://github.com/rohannc/Expenso">Expenso</a></strong> · <code>JavaScript</code> · pushed 2026-12-13<br>
-<strong><a href="https://github.com/rohannc/My_Portfolio">My_Portfolio</a></strong> · <code>Vue</code> · pushed 2026-12-13<br>
-<strong><a href="https://github.com/rohannc/Khoj-The_Ultimate_Guide">Khoj-The_Ultimate_Guide</a></strong> · <code>Java</code> · pushed 2026-10-08
-</p>
+<p align="center"><strong><a href="https://github.com/rohannc/Expenso">Expenso</a></strong><br><code>JavaScript</code> · pushed 2026-12-13</p>
+
+<p align="center"><strong><a href="https://github.com/rohannc/My_Portfolio">My_Portfolio</a></strong><br><code>Vue</code> · pushed 2026-12-13</p>
+
+<p align="center"><strong><a href="https://github.com/rohannc/Khoj-The_Ultimate_Guide">Khoj-The_Ultimate_Guide</a></strong><br><code>Java</code> · pushed 2026-10-08</p>
 
 <!-- recent-work:end -->
 
 <p align="center"><a href="https://github.com/rohannc?tab=repositories">View all repositories →</a></p>
-
-<h2 align="center">⚙️ &nbsp;Technical toolkit</h2>
-
-<p align="center">
-  <strong>Languages</strong><br>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" width="32" height="32" alt="Python" title="Python">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/java/java-original.svg" width="32" height="32" alt="Java" title="Java">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/c/c-original.svg" width="32" height="32" alt="C" title="C">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/cplusplus/cplusplus-original.svg" width="32" height="32" alt="C++" title="C++">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg" width="32" height="32" alt="JavaScript" title="JavaScript">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/kotlin/kotlin-original.svg" width="32" height="32" alt="Kotlin" title="Kotlin">
-  <br>
-  <sub>Python · Java · C · C++ · JavaScript · Kotlin</sub>
-</p>
-<p align="center">
-  <strong>Web &amp; APIs</strong><br>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vuejs/vuejs-original.svg" width="32" height="32" alt="Vue" title="Vue">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" width="32" height="32" alt="React" title="React">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/html5/html5-original.svg" width="32" height="32" alt="HTML" title="HTML">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/css3/css3-original.svg" width="32" height="32" alt="CSS" title="CSS">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/tailwindcss/tailwindcss-original.svg" width="32" height="32" alt="Tailwind CSS" title="Tailwind CSS">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/flask/flask-original.svg" width="32" height="32" alt="Flask" title="Flask">
-  <img src="./assets/toolkit-rest.svg" width="32" height="32" alt="REST" title="REST">
-  <br>
-  <sub>Vue · React · HTML · CSS · Tailwind CSS · Flask · REST</sub>
-</p>
-<p align="center">
-  <strong>Machine learning &amp; data</strong><br>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pandas/pandas-original.svg" width="32" height="32" alt="pandas" title="pandas">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/numpy/numpy-original.svg" width="32" height="32" alt="NumPy" title="NumPy">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/scikitlearn/scikitlearn-original.svg" width="32" height="32" alt="scikit-learn" title="scikit-learn">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/jupyter/jupyter-original.svg" width="32" height="32" alt="Jupyter" title="Jupyter">
-  <br>
-  <sub>pandas · NumPy · scikit-learn · Jupyter</sub>
-</p>
-<p align="center">
-  <strong>Databases &amp; tools</strong><br>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/mysql/mysql-original.svg" width="32" height="32" alt="MySQL" title="MySQL">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg" width="32" height="32" alt="PostgreSQL" title="PostgreSQL">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" width="32" height="32" alt="Git" title="Git">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vscode/vscode-original.svg" width="32" height="32" alt="VS Code" title="VS Code">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postman/postman-original.svg" width="32" height="32" alt="Postman" title="Postman">
-  <br>
-  <sub>MySQL · PostgreSQL · Git · VS Code · Postman</sub>
-</p>
 
 <h2 align="center">🏆 &nbsp;Achievements</h2>
 

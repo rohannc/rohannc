@@ -6,6 +6,11 @@
       <stop offset=".53" stop-color="#f9faff"/>
       <stop offset="1" stop-color="#d8f5ec"/>
     </linearGradient>
+    <linearGradient id="name-ink" x2="100%" y2="0%">
+      <stop offset="0" stop-color="#4d36a4"/>
+      <stop offset=".5" stop-color="#315e85"/>
+      <stop offset="1" stop-color="#076b5b"/>
+    </linearGradient>
     <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
       <circle cx="10" cy="10" r="1" fill="#365f75" opacity=".19"/>
     </pattern>
@@ -23,8 +28,8 @@
       <circle cx="118" cy="133" r="4"/><circle cx="842" cy="133" r="4"/>
       <path d="M480 49l5 7-5 7-5-7zM480 202l5 7-5 7-5-7z"/>
     </g>
-    <text x="480" y="147" text-anchor="middle" fill="#1e2140" font-family="Georgia, Times New Roman, serif" font-size="70" font-weight="700" letter-spacing="-2">Rohan <tspan fill="#5841a5" font-style="italic">Chakraborty</tspan></text>
-    <text x="480" y="180" text-anchor="middle" fill="#365f75" font-family="Cascadia Code, Consolas, monospace" font-size="17" letter-spacing="2">@rohannc</text>
+    <text x="480" y="148" text-anchor="middle" fill="url(#name-ink)" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="76" font-weight="750" letter-spacing="-3">Rohan Chakraborty</text>
+    <text x="480" y="185" text-anchor="middle" fill="#365f75" font-family="Cascadia Code, Consolas, monospace" font-size="19" letter-spacing="2">@rohannc</text>
   </g>
   <rect x="1" y="1" width="958" height="264" rx="26" fill="none" stroke="#d3d8ed" stroke-width="2"/>
 </svg>
