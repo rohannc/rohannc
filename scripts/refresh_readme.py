@@ -49,15 +49,14 @@ def fetch_repositories():
 
 
 def safe_text(value):
-    escaped = html.escape(" ".join(value.split()), quote=False)
-    return re.sub(r"([\\`*_{}\[\]()~|@#!])", r"\\\1", escaped)
+    return html.escape(" ".join(value.split()))
 
 
 def repo_link(repo, label):
     name = repo["name"]
     if not re.fullmatch(r"[A-Za-z0-9_.-]+", name) or name in {".", ".."}:
         raise ValueError(f"Invalid GitHub repository name: {name!r}")
-    return f"[{safe_text(label)}](https://github.com/{OWNER}/{name})"
+    return f'<a href="https://github.com/{OWNER}/{name}">{safe_text(label)}</a>'
 
 
 def featured_projects(repositories):
@@ -66,14 +65,14 @@ def featured_projects(repositories):
         repo = repositories[name]
         metadata = []
         if repo["language"]:
-            metadata.append(f"Primary GitHub language · {safe_text(repo['language'])}")
+            metadata.append(f"<code>{safe_text(repo['language'])}</code>")
         stars = repo["stargazers_count"]
         if stars:
             metadata.append(f"{stars} {'star' if stars == 1 else 'stars'}")
-        entry = f"### {repo_link(repo, title)}\n\n{description}"
+        entry = f'<h3 align="center">{repo_link(repo, title)}</h3>\n<p align="center">{safe_text(description)}'
         if metadata:
-            entry += "\n\n_" + " · ".join(metadata) + "_"
-        rows.append(entry)
+            entry += "<br>" + " · ".join(metadata)
+        rows.append(entry + "</p>")
     return "\n\n".join(rows)
 
 
@@ -87,10 +86,11 @@ def recent_work(repositories):
     rows = []
     for repo in recent:
         pushed = datetime.fromisoformat(repo["pushed_at"]).date().isoformat()
-        details = [safe_text(repo["language"])] if repo["language"] else []
+        details = [f"<code>{safe_text(repo['language'])}</code>"] if repo["language"] else []
         details.append(f"pushed {pushed}")
-        rows.append(f"- {repo_link(repo, repo['name'])} · {' · '.join(details)}")
-    return "\n".join(rows) or "No recent public repositories to show."
+        rows.append(f"<strong>{repo_link(repo, repo['name'])}</strong> · {' · '.join(details)}")
+    content = "<br>\n".join(rows) or "No recent public repositories to show."
+    return f'<p align="center">\n{content}\n</p>'
 
 
 def replace_block(readme, name, content):

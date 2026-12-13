@@ -1,15 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 170" width="960" height="170">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="266" viewBox="0 0 960 266" role="img" aria-labelledby="title">
+  <title id="title">Rohan Chakraborty</title>
   <defs>
-    <linearGradient id="background" x2="100%" y2="90%">
-      <stop stop-color="#f2f1ff"/>
-      <stop offset="1" stop-color="#d6f5ed"/>
+    <linearGradient id="surface" x2="100%" y2="100%">
+      <stop stop-color="#e8e6ff"/>
+      <stop offset=".53" stop-color="#f9faff"/>
+      <stop offset="1" stop-color="#d8f5ec"/>
     </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#365f75" opacity=".19"/>
+    </pattern>
+    <clipPath id="bounds"><rect x="1" y="1" width="958" height="264" rx="26"/></clipPath>
   </defs>
-  <rect x="1" y="1" width="958" height="168" rx="20" fill="url(#background)" stroke="#c5c6eb" stroke-width="2"/>
-  <g fill="none" stroke="#147d75" stroke-width="2" opacity=".55">
-    <path d="M545 1v32l49 49h86l87 87M645 1v25l34 34h60l109 109M960 38h-74l-31 31h-58L762 34V1M960 137h-44l-42-42h-48"/>
-    <circle cx="594" cy="82" r="5"/><circle cx="739" cy="60" r="5"/><circle cx="797" cy="69" r="5"/><circle cx="826" cy="95" r="5"/>
+  <g clip-path="url(#bounds)">
+    <path fill="url(#surface)" d="M0 0h960v266H0z"/>
+    <path fill="url(#dots)" d="M0 0h960v266H0z"/>
+    <g fill="none" stroke="#365f75" opacity=".27">
+      <circle cx="0" cy="133" r="108"/><circle cx="0" cy="133" r="143"/><circle cx="0" cy="133" r="178"/>
+      <circle cx="960" cy="133" r="108"/><circle cx="960" cy="133" r="143"/><circle cx="960" cy="133" r="178"/>
+      <path d="M0 133h118m724 0h118M480 0v49m0 167v50"/>
+    </g>
+    <g fill="#365f75">
+      <circle cx="118" cy="133" r="4"/><circle cx="842" cy="133" r="4"/>
+      <path d="M480 49l5 7-5 7-5-7zM480 202l5 7-5 7-5-7z"/>
+    </g>
+    <text x="480" y="147" text-anchor="middle" fill="#1e2140" font-family="system-ui, sans-serif" font-size="65" font-weight="700" letter-spacing="-2.5">Rohan Chakraborty</text>
+    <text x="480" y="180" text-anchor="middle" fill="#365f75" font-family="monospace" font-size="17" letter-spacing="2">@rohannc</text>
   </g>
-  <text x="42" y="104" fill="#242454" font-family="monospace" font-size="59" font-weight="700" letter-spacing="-5">RC</text>
-  <path d="M45 121h62" stroke="#147d75" stroke-width="3" stroke-linecap="round"/>
+  <rect x="1" y="1" width="958" height="264" rx="26" fill="none" stroke="#d3d8ed" stroke-width="2"/>
 </svg>

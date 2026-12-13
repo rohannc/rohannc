@@ -1,78 +1,103 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img src="./assets/header-light.svg" alt="" width="960">
-</picture>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+    <img src="./assets/header-light.svg" alt="Rohan Chakraborty" width="960">
+  </picture>
+</h1>
 
-# Rohan Chakraborty
+<p align="center"><strong>Full-stack development · Applied machine learning · Competitive programming</strong></p>
+<p align="center">MCA, Jadavpur University · CGPA 8.70 · Kolkata, India</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/rohannc"><strong>LinkedIn</strong></a>
+  &nbsp;·&nbsp;
+  <a href="mailto:chakrabortyrohan.abc01@gmail.com"><strong>Email</strong></a>
+</p>
 
-I’m an MCA graduate from **Jadavpur University** (CGPA **8.70**) based in Kolkata, India. I build web apps and APIs, explore applied machine learning, and compete in programming and mystery-solving events.
-
-[LinkedIn](https://www.linkedin.com/in/rohannc) · [Email](mailto:chakrabortyrohan.abc01@gmail.com)
-
-## Featured projects
+<h2 align="center">Featured projects</h2>
 
 <!-- featured:start -->
 
-### [Deepfake Image Detection](https://github.com/rohannc/FinalYearProject_DeepFakeImageDetection)
+<h3 align="center"><a href="https://github.com/rohannc/FinalYearProject_DeepFakeImageDetection">Deepfake Image Detection</a></h3>
+<p align="center">My final-year project, combining a web interface with Python-based image detection.<br><code>HTML</code></p>
 
-My final-year project, combining a web interface with Python-based image detection.
+<h3 align="center"><a href="https://github.com/rohannc/CardiovascularDiseaseAPI">Cardiovascular Disease API</a></h3>
+<p align="center">A Flask API that serves predictions from a cardiovascular disease model.<br><code>Jupyter Notebook</code></p>
 
-_Primary GitHub language · HTML_
-
-### [Cardiovascular Disease API](https://github.com/rohannc/CardiovascularDiseaseAPI)
-
-A Flask API that serves predictions from a cardiovascular disease model.
-
-_Primary GitHub language · Jupyter Notebook_
-
-### [The Eleven](https://github.com/rohannc/Binary-Hackathon-2025)
-
-Our Binary Hackathon project uses cricket statistics and Gemma to calculate player credits for a fantasy cricket app, served through Flask.
-
-_Primary GitHub language · HTML_
+<h3 align="center"><a href="https://github.com/rohannc/Binary-Hackathon-2025">The Eleven</a></h3>
+<p align="center">Our Binary Hackathon project uses cricket statistics and Gemma to calculate player credits for a fantasy cricket app, served through Flask.<br><code>HTML</code></p>
 
 <!-- featured:end -->
 
-## Recently pushed
+<h2 align="center">Recently pushed</h2>
 
 <!-- recent-work:start -->
 
-- [Expenso](https://github.com/rohannc/Expenso) · JavaScript · pushed 2026-12-13
-- [My\_Portfolio](https://github.com/rohannc/My_Portfolio) · Vue · pushed 2026-12-13
-- [Khoj-The\_Ultimate\_Guide](https://github.com/rohannc/Khoj-The_Ultimate_Guide) · Java · pushed 2026-10-08
+<p align="center">
+<strong><a href="https://github.com/rohannc/Expenso">Expenso</a></strong> · <code>JavaScript</code> · pushed 2026-12-13<br>
+<strong><a href="https://github.com/rohannc/My_Portfolio">My_Portfolio</a></strong> · <code>Vue</code> · pushed 2026-12-13<br>
+<strong><a href="https://github.com/rohannc/Khoj-The_Ultimate_Guide">Khoj-The_Ultimate_Guide</a></strong> · <code>Java</code> · pushed 2026-10-08
+</p>
 
 <!-- recent-work:end -->
 
-[Browse all repositories](https://github.com/rohannc?tab=repositories)
+<p align="center"><a href="https://github.com/rohannc?tab=repositories">View all repositories →</a></p>
 
-## Technical toolkit
+<h2 align="center">Technical toolkit</h2>
 
-- **Languages** · Python, Java, C, C++, JavaScript, Kotlin
-- **Web & APIs** · Vue, React, HTML, CSS, Tailwind CSS, Flask, REST
-- **Machine learning & data** · pandas, NumPy, scikit-learn, Jupyter
-- **Databases & tools** · MySQL, PostgreSQL, Git, VS Code, Postman
+<p align="center">
+  <strong>Languages</strong><br>
+  <code>Python</code> <code>Java</code> <code>C</code> <code>C++</code> <code>JavaScript</code> <code>Kotlin</code>
+</p>
+<p align="center">
+  <strong>Web &amp; APIs</strong><br>
+  <code>Vue</code> <code>React</code> <code>HTML</code> <code>CSS</code> <code>Tailwind CSS</code> <code>Flask</code> <code>REST</code>
+</p>
+<p align="center">
+  <strong>Machine learning &amp; data</strong><br>
+  <code>pandas</code> <code>NumPy</code> <code>scikit-learn</code> <code>Jupyter</code>
+</p>
+<p align="center">
+  <strong>Databases &amp; tools</strong><br>
+  <code>MySQL</code> <code>PostgreSQL</code> <code>Git</code> <code>VS Code</code> <code>Postman</code>
+</p>
 
-## Achievements
+<h2 align="center">Achievements</h2>
 
-- **WBJECA 2024** · State rank **17** in the West Bengal MCA entrance exam
-- **Error 404** · 1st place at Envision 2k25, Ramakrishna Mission Residential College (Autonomous), Narendrapur
-- **Eureka** · 1st place in the mystery-solving competition at Ramakrishna Mission Vivekananda Centenary College, Rahara
-- **Sherlocked** · Team 1st place at Srijan ’25, Jadavpur University
+<p align="center">
+  <strong>State Rank 17</strong> · WBJECA 2024, West Bengal MCA entrance exam<br>
+  <strong>1st place</strong> · Error 404, Envision 2k25<br>
+  <strong>1st place</strong> · Eureka, mystery-solving competition<br>
+  <strong>Team 1st place</strong> · Sherlocked, Srijan ’25
+</p>
 
 <details>
-<summary>More competition results</summary>
+<summary align="center">Full competition record</summary>
 
-- **The Turing Show** · 3rd place at Perceptron 2025, Ramakrishna Mission Vivekananda Educational and Research Institute
-- **CodeCrafter** · 3rd place at IgniteX 1.0, International Management Institute, Kolkata
-- **Rahasyabhedi** · 3rd place in the mystery-solving competition at Nirdesh Tech Fest 2024, Ramakrishna Mission Vivekananda Centenary College, Rahara
-- **Doubleslash 3.0** · Finalist, IEEE Jadavpur University, Kolkata
-- **Code Mania V1.0** · Participant, Vidyasagar College, Kolkata
-
+<p align="center">
+  <strong>Error 404</strong> · 1st place, Envision 2k25, Ramakrishna Mission Residential College (Autonomous), Narendrapur<br>
+  <strong>Eureka</strong> · 1st place, Ramakrishna Mission Vivekananda Centenary College, Rahara<br>
+  <strong>Sherlocked</strong> · Team 1st place, Srijan ’25, Jadavpur University<br>
+  <strong>The Turing Show</strong> · 3rd place, Perceptron 2025, Ramakrishna Mission Vivekananda Educational and Research Institute<br>
+  <strong>CodeCrafter</strong> · 3rd place, IgniteX 1.0, International Management Institute, Kolkata<br>
+  <strong>Rahasyabhedi</strong> · 3rd place, Nirdesh Tech Fest 2024, Ramakrishna Mission Vivekananda Centenary College, Rahara<br>
+  <strong>Doubleslash 3.0</strong> · Finalist, IEEE Jadavpur University, Kolkata<br>
+  <strong>Code Mania V1.0</strong> · Participant, Vidyasagar College, Kolkata
+</p>
 </details>
 
-## Competitive programming
+<h2 align="center">Competitive programming</h2>
 
-[LeetCode](https://leetcode.com/u/rohanch0108003/) · [Codolio](https://codolio.com/profile/Rohann) · [GeeksforGeeks](https://www.geeksforgeeks.org/user/rohannju/)
+<p align="center">
+  <a href="https://leetcode.com/u/rohanch0108003/">LeetCode</a>
+  &nbsp;·&nbsp;
+  <a href="https://codolio.com/profile/Rohann">Codolio</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.geeksforgeeks.org/user/rohannju/">GeeksforGeeks</a>
+</p>
 
-[![LeetCode problem-solving stats for Rohan Chakraborty](https://leetcard.jacoblin.cool/rohanch0108003?theme=dark&font=Karma)](https://leetcode.com/u/rohanch0108003/)
+<p align="center">
+  <a href="https://leetcode.com/u/rohanch0108003/">
+    <img src="https://leetcard.jacoblin.cool/rohanch0108003?theme=dark&amp;font=Karma" alt="LeetCode problem-solving stats for Rohan Chakraborty" width="438">
+  </a>
+</p>
