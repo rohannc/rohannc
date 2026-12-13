@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="105" height="34" viewBox="0 0 105 34">
+  <title>LinkedIn</title>
+  <rect width="105" height="34" rx="10" fill="#5944a8"/>
+  <g transform="translate(9 6) scale(.92)" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <rect x='3' y='3' width='18' height='18' rx='3'/><path d='M8 10v6m0-9v.2m4 8.8v-6m0 2a2 2 0 0 1 4 0v4'/>
+  </g>
+  <text x="37" y="22" fill="#ffffff" font-family="system-ui, sans-serif" font-size="13" font-weight="650">LinkedIn</text>
+</svg>

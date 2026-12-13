@@ -9,12 +9,12 @@
 <p align="center"><strong>Full-stack development · Applied machine learning · Competitive programming</strong></p>
 <p align="center">MCA, Jadavpur University · CGPA 8.70 · Kolkata, India</p>
 <p align="center">
-  <a href="https://www.linkedin.com/in/rohannc"><strong>LinkedIn</strong></a>
-  &nbsp;·&nbsp;
-  <a href="mailto:chakrabortyrohan.abc01@gmail.com"><strong>Email</strong></a>
+  <a href="https://www.linkedin.com/in/rohannc"><img src="./assets/badge-linkedin.svg" alt="LinkedIn" height="34"></a>
+  &nbsp;
+  <a href="mailto:chakrabortyrohan.abc01@gmail.com"><img src="./assets/badge-email.svg" alt="Email" height="34"></a>
 </p>
 
-<h2 align="center">Featured projects</h2>
+<h2 align="center">✦ &nbsp;Featured projects</h2>
 
 <!-- featured:start -->
 
@@ -29,7 +29,7 @@
 
 <!-- featured:end -->
 
-<h2 align="center">Recently pushed</h2>
+<h2 align="center">↗ &nbsp;Recently pushed</h2>
 
 <!-- recent-work:start -->
 
@@ -43,7 +43,7 @@
 
 <p align="center"><a href="https://github.com/rohannc?tab=repositories">View all repositories →</a></p>
 
-<h2 align="center">Technical toolkit</h2>
+<h2 align="center">⚙️ &nbsp;Technical toolkit</h2>
 
 <p align="center">
   <strong>Languages</strong><br>
@@ -62,7 +62,7 @@
   <code>MySQL</code> <code>PostgreSQL</code> <code>Git</code> <code>VS Code</code> <code>Postman</code>
 </p>
 
-<h2 align="center">Achievements</h2>
+<h2 align="center">🏆 &nbsp;Achievements</h2>
 
 <p align="center">
   <strong>State Rank 17</strong> · WBJECA 2024, West Bengal MCA entrance exam<br>
@@ -86,14 +86,14 @@
 </p>
 </details>
 
-<h2 align="center">Competitive programming</h2>
+<h2 align="center">⌘ &nbsp;Competitive programming</h2>
 
 <p align="center">
-  <a href="https://leetcode.com/u/rohanch0108003/">LeetCode</a>
-  &nbsp;·&nbsp;
-  <a href="https://codolio.com/profile/Rohann">Codolio</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.geeksforgeeks.org/user/rohannju/">GeeksforGeeks</a>
+  <a href="https://leetcode.com/u/rohanch0108003/"><img src="./assets/badge-leetcode.svg" alt="LeetCode" height="34"></a>
+  &nbsp;
+  <a href="https://codolio.com/profile/Rohann"><img src="./assets/badge-codolio.svg" alt="Codolio" height="34"></a>
+  &nbsp;
+  <a href="https://www.geeksforgeeks.org/user/rohannju/"><img src="./assets/badge-geeksforgeeks.svg" alt="GeeksforGeeks" height="34"></a>
 </p>
 
 <p align="center">

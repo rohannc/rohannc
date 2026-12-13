@@ -23,8 +23,8 @@
       <circle cx="118" cy="133" r="4"/><circle cx="842" cy="133" r="4"/>
       <path d="M480 49l5 7-5 7-5-7zM480 202l5 7-5 7-5-7z"/>
     </g>
-    <text x="480" y="147" text-anchor="middle" fill="#1e2140" font-family="system-ui, sans-serif" font-size="65" font-weight="700" letter-spacing="-2.5">Rohan Chakraborty</text>
-    <text x="480" y="180" text-anchor="middle" fill="#365f75" font-family="monospace" font-size="17" letter-spacing="2">@rohannc</text>
+    <text x="480" y="147" text-anchor="middle" fill="#1e2140" font-family="Georgia, Times New Roman, serif" font-size="70" font-weight="700" letter-spacing="-2">Rohan <tspan fill="#5841a5" font-style="italic">Chakraborty</tspan></text>
+    <text x="480" y="180" text-anchor="middle" fill="#365f75" font-family="Cascadia Code, Consolas, monospace" font-size="17" letter-spacing="2">@rohannc</text>
   </g>
   <rect x="1" y="1" width="958" height="264" rx="26" fill="none" stroke="#d3d8ed" stroke-width="2"/>
 </svg>
