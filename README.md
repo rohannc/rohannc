@@ -47,19 +47,45 @@
 
 <p align="center">
   <strong>Languages</strong><br>
-  <code>Python</code> <code>Java</code> <code>C</code> <code>C++</code> <code>JavaScript</code> <code>Kotlin</code>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" width="32" height="32" alt="Python" title="Python">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/java/java-original.svg" width="32" height="32" alt="Java" title="Java">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/c/c-original.svg" width="32" height="32" alt="C" title="C">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/cplusplus/cplusplus-original.svg" width="32" height="32" alt="C++" title="C++">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg" width="32" height="32" alt="JavaScript" title="JavaScript">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/kotlin/kotlin-original.svg" width="32" height="32" alt="Kotlin" title="Kotlin">
+  <br>
+  <sub>Python · Java · C · C++ · JavaScript · Kotlin</sub>
 </p>
 <p align="center">
   <strong>Web &amp; APIs</strong><br>
-  <code>Vue</code> <code>React</code> <code>HTML</code> <code>CSS</code> <code>Tailwind CSS</code> <code>Flask</code> <code>REST</code>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vuejs/vuejs-original.svg" width="32" height="32" alt="Vue" title="Vue">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" width="32" height="32" alt="React" title="React">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/html5/html5-original.svg" width="32" height="32" alt="HTML" title="HTML">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/css3/css3-original.svg" width="32" height="32" alt="CSS" title="CSS">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/tailwindcss/tailwindcss-original.svg" width="32" height="32" alt="Tailwind CSS" title="Tailwind CSS">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/flask/flask-original.svg" width="32" height="32" alt="Flask" title="Flask">
+  <img src="./assets/toolkit-rest.svg" width="32" height="32" alt="REST" title="REST">
+  <br>
+  <sub>Vue · React · HTML · CSS · Tailwind CSS · Flask · REST</sub>
 </p>
 <p align="center">
   <strong>Machine learning &amp; data</strong><br>
-  <code>pandas</code> <code>NumPy</code> <code>scikit-learn</code> <code>Jupyter</code>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pandas/pandas-original.svg" width="32" height="32" alt="pandas" title="pandas">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/numpy/numpy-original.svg" width="32" height="32" alt="NumPy" title="NumPy">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/scikitlearn/scikitlearn-original.svg" width="32" height="32" alt="scikit-learn" title="scikit-learn">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/jupyter/jupyter-original.svg" width="32" height="32" alt="Jupyter" title="Jupyter">
+  <br>
+  <sub>pandas · NumPy · scikit-learn · Jupyter</sub>
 </p>
 <p align="center">
   <strong>Databases &amp; tools</strong><br>
-  <code>MySQL</code> <code>PostgreSQL</code> <code>Git</code> <code>VS Code</code> <code>Postman</code>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/mysql/mysql-original.svg" width="32" height="32" alt="MySQL" title="MySQL">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg" width="32" height="32" alt="PostgreSQL" title="PostgreSQL">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" width="32" height="32" alt="Git" title="Git">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vscode/vscode-original.svg" width="32" height="32" alt="VS Code" title="VS Code">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postman/postman-original.svg" width="32" height="32" alt="Postman" title="Postman">
+  <br>
+  <sub>MySQL · PostgreSQL · Git · VS Code · Postman</sub>
 </p>
 
 <h2 align="center">🏆 &nbsp;Achievements</h2>
