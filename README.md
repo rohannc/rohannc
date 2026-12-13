@@ -14,25 +14,35 @@
   <a href="mailto:chakrabortyrohan.abc01@gmail.com"><img src="./assets/badge-email.svg" alt="Email" height="34"></a>
 </p>
 
-<h2 align="center">✦ &nbsp;Featured projects</h2>
+<p align="center">
+  <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#technical-toolkit">Toolkit</a> &nbsp;·&nbsp;
+  <a href="#recent-activity">Activity</a> &nbsp;·&nbsp;
+  <a href="#achievements">Achievements</a>
+</p>
+
+<h2 align="center">Featured projects</h2>
 
 <!-- featured:start -->
 
-<h3 align="center"><a href="https://github.com/rohannc/FinalYearProject_DeepFakeImageDetection">Deepfake Image Detection</a></h3>
-<p align="center">My final-year project, combining a web interface with Python-based image detection.</p>
-<p align="center"><code>HTML</code></p>
+<h3><a href="https://github.com/rohannc/FinalYearProject_DeepFakeImageDetection">Deepfake Image Detection</a></h3>
+<p>A Python and Flask application that pairs a deep-learning classifier with Error Level Analysis to inspect potentially manipulated images.</p>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/deepfake-pipeline-light.svg"><img src="./assets/deepfake-pipeline.svg" width="780" alt="Detection pipeline: image input, parallel model and forensic analysis, then a result."></picture></p>
+<p><strong><a href="https://github.com/rohannc/FinalYearProject_DeepFakeImageDetection">Explore the repository →</a></strong></p>
+<p><code>Python</code> <code>Flask</code> <code>OpenCV</code></p>
+<p><sub>GitHub primary language · <code>HTML</code></sub></p>
 
-<h3 align="center"><a href="https://github.com/rohannc/CardiovascularDiseaseAPI">Cardiovascular Disease API</a></h3>
-<p align="center">A Flask API that serves predictions from a cardiovascular disease model.</p>
-<p align="center"><code>Jupyter Notebook</code></p>
+<h3><a href="https://github.com/rohannc/CardiovascularDiseaseAPI">Cardiovascular Disease API</a></h3>
+<p>A Flask API that serves predictions from a cardiovascular disease model.</p>
+<p><sub>GitHub primary language · <code>Jupyter Notebook</code></sub></p>
 
-<h3 align="center"><a href="https://github.com/rohannc/Binary-Hackathon-2025">The Eleven</a></h3>
-<p align="center">Our Binary Hackathon project uses cricket statistics and Gemma to calculate player credits for a fantasy cricket app, served through Flask.</p>
-<p align="center"><code>HTML</code></p>
+<h3><a href="https://github.com/rohannc/Binary-Hackathon-2025">The Eleven</a></h3>
+<p>Our Binary Hackathon project uses cricket statistics and Gemma to calculate player credits for a fantasy cricket app, served through Flask.</p>
+<p><sub>GitHub primary language · <code>HTML</code></sub></p>
 
 <!-- featured:end -->
 
-<h2 align="center">⚙️ &nbsp;Technical toolkit</h2>
+<h2 align="center">Technical toolkit</h2>
 
 <h3 align="center">Languages</h3>
 
@@ -102,21 +112,24 @@
 
 <p align="center">MySQL · PostgreSQL · Git · VS Code · Postman</p>
 
-<h2 align="center">↗ &nbsp;Recently pushed</h2>
+<h2 align="center">Recent activity</h2>
 
 <!-- recent-work:start -->
 
-<p align="center"><strong><a href="https://github.com/rohannc/Expenso">Expenso</a></strong><br><code>JavaScript</code> · pushed 2026-12-13</p>
-
-<p align="center"><strong><a href="https://github.com/rohannc/My_Portfolio">My_Portfolio</a></strong><br><code>Vue</code> · pushed 2026-12-13</p>
-
-<p align="center"><strong><a href="https://github.com/rohannc/Khoj-The_Ultimate_Guide">Khoj-The_Ultimate_Guide</a></strong><br><code>Java</code> · pushed 2026-10-08</p>
+<table>
+<thead><tr><th scope="col">Repository</th><th scope="col">Last push (UTC)</th></tr></thead>
+<tbody>
+<tr><td><a href="https://github.com/rohannc/Expenso">Expenso</a><br><code>JavaScript</code></td><td>2026-12-13</td></tr>
+<tr><td><a href="https://github.com/rohannc/My_Portfolio">My_Portfolio</a><br><code>Vue</code></td><td>2026-12-13</td></tr>
+<tr><td><a href="https://github.com/rohannc/Khoj-The_Ultimate_Guide">Khoj-The_Ultimate_Guide</a><br><code>Java</code></td><td>2026-10-08</td></tr>
+</tbody>
+</table>
 
 <!-- recent-work:end -->
 
 <p align="center"><a href="https://github.com/rohannc?tab=repositories">View all repositories →</a></p>
 
-<h2 align="center">🏆 &nbsp;Achievements</h2>
+<h2 align="center">Achievements</h2>
 
 <p align="center">
   <strong>State Rank 17</strong> · WBJECA 2024, West Bengal MCA entrance exam<br>
@@ -140,7 +153,7 @@
 </p>
 </details>
 
-<h2 align="center">⌘ &nbsp;Competitive programming</h2>
+<h2 align="center">Competitive programming</h2>
 
 <p align="center">
   <a href="https://leetcode.com/u/rohanch0108003/"><img src="./assets/badge-leetcode.svg" alt="LeetCode" height="34"></a>

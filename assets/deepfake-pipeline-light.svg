@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="216" viewBox="0 0 780 216" role="img" aria-labelledby="title">
+  <title id="title">Deepfake Image Detection pipeline</title>
+  <defs>
+    <linearGradient id="surface" x2="100%" y2="100%">
+      <stop stop-color="#f6f4ff"/>
+      <stop offset="1" stop-color="#edfaf8"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M0 20V0h20" fill="none" stroke="#b6c5eb" opacity=".38"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="778" height="214" rx="18" fill="url(#surface)" stroke="#a8b2d5"/>
+  <rect x="1" y="1" width="778" height="214" rx="18" fill="url(#grid)"/>
+  <path d="M172 108h36l34-46h31m-65 46 34 46h31m208-92h32l36 46h28m-96 46h32l36-46" stroke="#6376aa" stroke-width="2" fill="none"/>
+  <g stroke-width="1.5">
+    <rect x="28" y="79" width="144" height="58" rx="10" fill="#eaf0ff" stroke="#7b8fc5"/>
+    <rect x="273" y="32" width="208" height="60" rx="10" fill="#efe6ff" stroke="#ac8ce5"/>
+    <rect x="273" y="124" width="208" height="60" rx="10" fill="#daf4f0" stroke="#55a9a5"/>
+    <rect x="577" y="79" width="175" height="58" rx="10" fill="#e0f7e9" stroke="#58a985"/>
+  </g>
+  <g text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="650">
+    <text x="100" y="115" fill="#24365d">Image input</text>
+    <text x="377" y="69" fill="#583995">Deep-learning model</text>
+    <text x="377" y="161" fill="#176462">Error Level Analysis</text>
+    <text x="664.5" y="115" fill="#176246">Detection result</text>
+  </g>
+  <g fill="#7b8fc5">
+    <circle cx="208" cy="108" r="3"/>
+    <circle cx="549" cy="108" r="3"/>
+  </g>
+</svg>

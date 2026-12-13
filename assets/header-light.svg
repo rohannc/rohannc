@@ -19,17 +19,16 @@
   <g clip-path="url(#bounds)">
     <path fill="url(#surface)" d="M0 0h960v266H0z"/>
     <path fill="url(#dots)" d="M0 0h960v266H0z"/>
-    <g fill="none" stroke="#365f75" opacity=".27">
-      <circle cx="0" cy="133" r="108"/><circle cx="0" cy="133" r="143"/><circle cx="0" cy="133" r="178"/>
-      <circle cx="960" cy="133" r="108"/><circle cx="960" cy="133" r="143"/><circle cx="960" cy="133" r="178"/>
-      <path d="M0 133h118m724 0h118M480 0v49m0 167v50"/>
+    <g fill="none" stroke="#9aabd1" stroke-width="1">
+      <path d="M1 53h958" opacity=".7"/>
+      <path d="M26 72h138l35 35h45M934 72H796l-35 35h-45M26 240h166l29-29h70M934 240H768l-29-29h-70" opacity=".45"/>
     </g>
-    <g fill="#365f75">
-      <circle cx="118" cy="133" r="4"/><circle cx="842" cy="133" r="4"/>
-      <path d="M480 49l5 7-5 7-5-7zM480 202l5 7-5 7-5-7z"/>
-    </g>
-    <text x="480" y="148" text-anchor="middle" fill="url(#name-ink)" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="76" font-weight="750" letter-spacing="-3">Rohan Chakraborty</text>
-    <text x="480" y="185" text-anchor="middle" fill="#365f75" font-family="Cascadia Code, Consolas, monospace" font-size="19" letter-spacing="2">@rohannc</text>
+    <circle cx="34" cy="28" r="4" fill="#ab82ed"/>
+    <circle cx="51" cy="28" r="4" fill="#64a2ed"/>
+    <circle cx="68" cy="28" r="4" fill="#45b8a1"/>
+    <text x="480" y="34" text-anchor="middle" fill="#395070" font-family="Consolas, monospace" font-size="16" letter-spacing="1">~/rohannc</text>
+    <text x="480" y="161" text-anchor="middle" fill="url(#name-ink)" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="76" font-weight="750" letter-spacing="-3">Rohan Chakraborty</text>
+    <path d="M432 198h96" stroke="#9aabd1" stroke-width="2" stroke-linecap="round"/>
   </g>
   <rect x="1" y="1" width="958" height="264" rx="26" fill="none" stroke="#d3d8ed" stroke-width="2"/>
 </svg>
