@@ -1,6 +1,8 @@
-<h1 align="center">
-  <img src="./assets/kolkata-sketch.webp" width="1080" alt="Rohan Chakraborty — an ink and watercolor sketch of a yellow Kolkata taxi beside the Hooghly and Howrah Bridge">
-</h1>
+<p align="center">
+  <picture>
+    <img src="./assets/kolkata-sketch.webp" width="1080" alt="Rohan Chakraborty — an ink and watercolor sketch of a yellow Kolkata taxi beside the Hooghly and Howrah Bridge">
+  </picture>
+</p>
 
 <p align="center">
   <picture>
@@ -19,7 +21,12 @@
   <a href="mailto:chakrabortyrohan.abc01@gmail.com"><img src="./assets/mail.svg" alt="Email" height="32"></a>
 </p>
 
-<h2 align="center">🛠️ &nbsp;What I’ve built</h2>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/work-title-dark.svg">
+    <img src="./assets/work-title-light.svg" alt="What I’ve built" width="400">
+  </picture>
+</p>
 
 | Project | Description |
 |:---:|:---|
@@ -27,7 +34,12 @@
 | 🏥<br>**Khoj** | I built a `Spring Boot` API and `Vue` dashboards where patients book appointments, doctors write prescriptions, and clinics manage schedules. |
 | 🏏<br>**The Eleven** | Our fantasy cricket app uses `Gemma` to estimate each player’s credit cost from recent match stats. A `Flask` API supplies those costs as users build their teams. |
 
-<h2 align="center"><img src="./assets/stack.svg" width="28" height="28" align="absmiddle" alt=""> &nbsp;Technical toolkit</h2>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-title-dark.svg">
+    <img src="./assets/stack-title-light.svg" alt="Technical toolkit" width="400">
+  </picture>
+</p>
 
 <p align="center"><strong>Languages</strong></p>
 <p align="center">
@@ -98,7 +110,12 @@
   <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postman/postman-original.svg" alt="Postman" title="Postman">
 </p>
 
-<h2 align="center"><img src="./assets/trophy.svg" width="28" height="28" align="absmiddle" alt=""> &nbsp;Problem solving</h2>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/trophy-title-dark.svg">
+    <img src="./assets/trophy-title-light.svg" alt="Problem solving" width="400">
+  </picture>
+</p>
 
 <!-- coding:start -->
 
@@ -137,7 +154,12 @@
 </details>
 </div>
 
-<h2 align="center"><img src="./assets/activity.svg" width="28" height="28" align="absmiddle" alt=""> &nbsp;Recent pushes</h2>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-title-dark.svg">
+    <img src="./assets/activity-title-light.svg" alt="Recent pushes" width="400">
+  </picture>
+</p>
 
 <!-- recent-work:start -->
 
