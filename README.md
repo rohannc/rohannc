@@ -19,38 +19,13 @@
   <a href="mailto:chakrabortyrohan.abc01@gmail.com"><img src="./assets/mail.svg" alt="Email" height="32"></a>
 </p>
 
-<h2 align="center"><img src="./assets/work.svg" width="28" height="28" align="absmiddle" alt=""> &nbsp;Selected projects</h2>
+<h2 align="center">🛠️ &nbsp;What I’ve built</h2>
 
-<!-- featured:start -->
-
-<p align="center">
-  <a href="https://github.com/rohannc/FinalYearProject_DeepFakeImageDetection"><picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/deepfake.png">
-    <img src="./assets/deepfake.svg" width="242" alt="Deepfake detection repository"></picture></a>
-  &nbsp;
-  <a href="https://github.com/rohannc/Khoj-The_Ultimate_Guide"><picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/khoj.png">
-    <img src="./assets/khoj.svg" width="242" alt="Khoj repository"></picture></a>
-  &nbsp;
-  <a href="https://github.com/rohannc/Binary-Hackathon-2025"><picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/eleven.png">
-    <img src="./assets/eleven.svg" width="242" alt="The Eleven repository"></picture></a>
-</p>
-
-<div align="center">
-<details>
-<summary>Project notes and repository details</summary>
-
-<p><strong><a href="https://github.com/rohannc/FinalYearProject_DeepFakeImageDetection">Deepfake detection</a></strong><br>I built the image forensics workflow and integrated it with the frontend. Error Level Analysis lets users inspect compression differences alongside the model’s prediction.<br><sub>Primary language on GitHub · <code>HTML</code></sub></p>
-
-<p><strong><a href="https://github.com/rohannc/Khoj-The_Ultimate_Guide">Khoj</a></strong><br>I built a Spring Boot API and Vue interface for patients, doctors and clinics to manage appointments, prescriptions and medical records.<br><sub>Primary language on GitHub · <code>Java</code></sub></p>
-
-<p><strong><a href="https://github.com/rohannc/Binary-Hackathon-2025">The Eleven</a></strong><br>For the Binary hackathon, our team used Gemma to estimate fantasy cricket player credits from recent match statistics and served them through Flask.<br><sub>Primary language on GitHub · <code>HTML</code></sub></p>
-
-</details>
-</div>
-
-<!-- featured:end -->
+| Project | Description |
+|:---:|:---|
+| 🔍<br>**Deepfake Detection** | I built a view that shows **Error Level Analysis** alongside a model’s prediction, so users can inspect an image for signs of editing. |
+| 🏥<br>**Khoj** | I built a `Spring Boot` API and `Vue` dashboards where patients book appointments, doctors write prescriptions, and clinics manage schedules. |
+| 🏏<br>**The Eleven** | Our fantasy cricket app uses `Gemma` to estimate each player’s credit cost from recent match stats. A `Flask` API supplies those costs as users build their teams. |
 
 <h2 align="center"><img src="./assets/stack.svg" width="28" height="28" align="absmiddle" alt=""> &nbsp;Technical toolkit</h2>
 

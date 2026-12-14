@@ -14,29 +14,12 @@ from urllib.request import Request, urlopen
 OWNER = "rohannc"
 README = Path(__file__).resolve().parents[1] / "README.md"
 CODOLIO_STATS = "https://raw.githubusercontent.com/rohannc/My_Portfolio/HEAD/src/data/codolioStats.json"
-FEATURED = (
-    (
-        "FinalYearProject_DeepFakeImageDetection",
-        "Deepfake detection",
-        "deepfake",
-        "I built the image forensics workflow and integrated it with the frontend. "
-        "Error Level Analysis lets users inspect compression differences alongside the model’s prediction.",
-    ),
-    (
-        "Khoj-The_Ultimate_Guide",
-        "Khoj",
-        "khoj",
-        "I built a Spring Boot API and Vue interface for patients, doctors and clinics "
-        "to manage appointments, prescriptions and medical records.",
-    ),
-    (
-        "Binary-Hackathon-2025",
-        "The Eleven",
-        "eleven",
-        "For the Binary hackathon, our team used Gemma to estimate fantasy cricket "
-        "player credits from recent match statistics and served them through Flask.",
-    ),
-)
+# Keep projects already described in the README out of the recent pushes list.
+FEATURED_REPOS = {
+    "FinalYearProject_DeepFakeImageDetection",
+    "Khoj-The_Ultimate_Guide",
+    "Binary-Hackathon-2025",
+}
 
 
 def fetch_repositories():
@@ -68,38 +51,8 @@ def repo_url(repo):
     return f"https://github.com/{OWNER}/{name}"
 
 
-def featured_projects(repositories):
-    cards = []
-    notes = []
-    for name, title, artwork, description in FEATURED:
-        repo = repositories[name]
-        url = repo_url(repo)
-        cards.append(
-            f'  <a href="{url}"><picture>\n'
-            f'    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/{artwork}.png">\n'
-            f'    <img src="./assets/{artwork}.svg" width="242" alt="{safe_text(title)} repository"></picture></a>'
-        )
-        metadata = []
-        if repo["language"]:
-            metadata.append(f"Primary language on GitHub · <code>{safe_text(repo['language'])}</code>")
-        stars = repo["stargazers_count"]
-        if stars:
-            metadata.append(f"{stars} {'star' if stars == 1 else 'stars'}")
-        entry = f'<p><strong><a href="{url}">{safe_text(title)}</a></strong><br>{safe_text(description)}'
-        if metadata:
-            entry += "<br><sub>" + " · ".join(metadata) + "</sub>"
-        notes.append(entry + "</p>")
-    gallery = "\n  &nbsp;\n".join(cards)
-    return (
-        f'<p align="center">\n{gallery}\n</p>\n\n'
-        '<div align="center">\n<details>\n<summary>Project notes and repository details</summary>\n\n'
-        + "\n\n".join(notes) + "\n\n</details>\n</div>"
-    )
-
-
 def recent_work(repositories):
-    excluded = {project[0] for project in FEATURED}
-    excluded.add(OWNER)
+    excluded = FEATURED_REPOS | {OWNER}
     eligible = (
         repo for name, repo in repositories.items()
         if name not in excluded and not repo["fork"] and not repo["archived"] and repo["pushed_at"]
@@ -147,8 +100,7 @@ def replace_block(readme, name, content):
 def main():
     original = README.read_text(encoding="utf-8")
     repositories = {repo["name"]: repo for repo in fetch_repositories() if not repo["private"]}
-    updated = replace_block(original, "featured", featured_projects(repositories))
-    updated = replace_block(updated, "recent-work", recent_work(repositories))
+    updated = replace_block(original, "recent-work", recent_work(repositories))
     try:
         record = coding_record()
     except (OSError, HTTPException, ValueError, KeyError, TypeError) as error:
