@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="145" height="34" viewBox="0 0 145 34">
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="38" viewBox="0 0 150 38">
   <title>GeeksforGeeks</title>
-  <rect width="145" height="34" rx="10" fill="#12645d"/>
-  <g transform="translate(9 6) scale(.92)" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-    <path d='M3 11h18m-9 0v3m-8-3V9a3 3 0 0 1 6 0m4 0a3 3 0 0 1 6 0v2M4 11v3a3 3 0 0 0 6 0m4 0a3 3 0 0 0 6 0v-3'/>
+  <rect width="150" height="38" rx="19" fill="#b9eadb"/>
+  <g transform="translate(10 7)" fill="none" stroke="#1d4446" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M11 9a5.25 5.25 0 1 0 .6 3H1m12-3a5.25 5.25 0 1 1-.6 3H23M11 12h2"/>
   </g>
-  <text x="37" y="22" fill="#ffffff" font-family="system-ui, sans-serif" font-size="13" font-weight="650">GeeksforGeeks</text>
+  <text x="37" y="24" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="650" fill="#1d4446">GeeksforGeeks</text>
 </svg>

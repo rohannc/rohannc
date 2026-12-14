@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="78" viewBox="0 0 360 78" role="img" aria-labelledby="title">
+  <title id="title">Khoj The Ultimate Guide FrontEnd · Vue · Pushed 07 Oct 2026</title>
+  <style>
+    svg {
+      --paper: #fff9ef; --rule: #e7d9c4; --ink: #123f42;
+      --copy: #314553; --accent: #ab3828; --mint: #0c6762; --tint: #ffe5c6;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --paper: #142326; --rule: #354547; --ink: #ffedcc;
+        --copy: #dfe7e5; --accent: #ff9c76; --mint: #8eded0; --tint: #49322a;
+      }
+    }
+    text { fill: var(--ink); font-weight: 700; letter-spacing: -.4px; }
+    .label { fill: var(--copy); font-weight: 550; letter-spacing: 0; }
+    .accent { fill: var(--accent); }
+    .icon { fill: none; stroke: var(--mint); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <rect x=".5" y=".5" width="359" height="77" rx="18" fill="var(--paper)" stroke="var(--rule)"/>
+  <text x="17" y="30" font-size="18" textLength="291" lengthAdjust="spacingAndGlyphs">Khoj The Ultimate Guide FrontEnd</text>
+  <circle cx="22" cy="55" r="5" fill="#42b883"/>
+  <text x="35" y="60" font-size="16" class="label">Vue</text>
+  <g class="icon" transform="translate(205 45)">
+    <rect x="1" y="3" width="16" height="15" rx="3"/><path d="M1 8h16M5 1v4m8-4v4"/>
+  </g>
+  <text x="232" y="60" class="label" font-size="16">07 Oct 2026</text>
+  <g class="icon" transform="translate(323 16)">
+    <path d="M1 14 14 1M3 1h11v11" stroke="var(--accent)"/>
+  </g>
+</svg>

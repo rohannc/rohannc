@@ -122,62 +122,78 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/trophy-title-dark.svg">
-    <img src="./assets/trophy-title-light.svg" alt="Problem solving" width="400">
+    <img src="./assets/trophy-title-light.svg" alt="Coding stats" width="400">
   </picture>
 </p>
 
 <!-- coding:start -->
 
-<p align="center"><strong>1,824</strong> problems solved &nbsp; · &nbsp; <strong>28</strong> contests &nbsp; · &nbsp; <strong>287</strong> days in my longest streak<br>
-  <sub>Codolio snapshot · 13 Dec 2026</sub>
+<p align="center">
+  <picture>
+    <source media="(max-width: 910px)" srcset="./assets/generated/coding-mobile.svg">
+    <img src="./assets/generated/coding.svg" alt="1,824 problems solved · 28 contests · Longest streak of 287 days. Codolio snapshot · 13 Dec 2026">
+  </picture>
 </p>
 
 <!-- coding:end -->
 
 <p align="center">
-  <a href="https://leetcode.com/u/rohanch0108003/">LeetCode</a> &nbsp; · &nbsp;
-  <a href="https://codolio.com/profile/Rohann">Codolio</a> &nbsp; · &nbsp;
-  <a href="https://www.geeksforgeeks.org/user/rohannju/">GeeksforGeeks</a>
+  <a href="https://leetcode.com/u/rohanch0108003/"><img src="./assets/badge-leetcode.svg" alt="LeetCode" height="30"></a>&nbsp;
+  <a href="https://codolio.com/profile/Rohann"><img src="./assets/badge-codolio.svg" alt="Codolio" height="30"></a>&nbsp;
+  <a href="https://www.geeksforgeeks.org/user/rohannju/"><img src="./assets/badge-geeksforgeeks.svg" alt="GeeksforGeeks" height="30"></a>
 </p>
 
 <p align="center">
-  <strong>State rank 17</strong> in WBJECA 2024 &nbsp; · &nbsp; <strong>MCA</strong> from Jadavpur University, CGPA 8.70<br>
-  First place in Error 404, Eureka and the team event Sherlocked.
+  <picture><img src="./assets/label-highlights.svg" alt="Highlights"></picture>
 </p>
 
-<div align="center">
-<details>
-<summary>Competition results</summary>
+<p align="center">
+  <picture>
+    <source media="(max-width: 910px)" srcset="./assets/highlights-mobile.svg">
+    <img src="./assets/highlights.svg" alt="State rank 17 in WBJECA 2024. MCA from Jadavpur University, CGPA 8.70. First place in Error 404, Eureka and the team event Sherlocked.">
+  </picture>
+</p>
 
-| Result | Event | Host |
-|:--|:--|:--|
-| 1st | Error 404 · Envision 2k25 | Ramakrishna Mission Residential College (Autonomous), Narendrapur |
-| 1st | Eureka · Mystery solving | Ramakrishna Mission Vivekananda Centenary College, Rahara |
-| Team 1st | Sherlocked · Srijan ’25 | Jadavpur University |
-| 3rd | The Turing Show · Perceptron 2025 | Ramakrishna Mission Vivekananda Educational and Research Institute |
-| 3rd | CodeCrafter · IgniteX 1.0 | International Management Institute, Kolkata |
-| 3rd | Rahasyabhedi · Nirdesh Tech Fest 2024 | Ramakrishna Mission Vivekananda Centenary College, Rahara |
-| Finalist | Doubleslash 3.0 | IEEE Jadavpur University |
-| Participant | Code Mania V1.0 | Vidyasagar College, Kolkata |
-
+<details align="center">
+  <summary><picture><img src="./assets/label-competitions.svg" alt="Competition results" align="middle"></picture></summary>
+  <p align="center">
+    <picture>
+      <source media="(max-width: 910px)" srcset="./assets/competitions-mobile.svg">
+      <img src="./assets/competitions.svg" alt="1st — Error 404 · Envision 2k25 — Ramakrishna Mission Residential College (Autonomous), Narendrapur. 1st — Eureka · Mystery solving — Ramakrishna Mission Vivekananda Centenary College, Rahara. Team 1st — Sherlocked · Srijan ’25 — Jadavpur University. 3rd — The Turing Show · Perceptron 2025 — Ramakrishna Mission Vivekananda Educational and Research Institute. 3rd — CodeCrafter · IgniteX 1.0 — International Management Institute, Kolkata. 3rd — Rahasyabhedi · Nirdesh Tech Fest 2024 — Ramakrishna Mission Vivekananda Centenary College, Rahara. Finalist — Doubleslash 3.0 — IEEE Jadavpur University. Participant — Code Mania V1.0 — Vidyasagar College, Kolkata.">
+    </picture>
+  </p>
 </details>
-</div>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-title-dark.svg">
-    <img src="./assets/activity-title-light.svg" alt="Recent pushes" width="400">
+    <img src="./assets/activity-title-light.svg" alt="Recent activity" width="400">
   </picture>
 </p>
 
 <!-- recent-work:start -->
 
 <p align="center">
-  <a href="https://github.com/rohannc/My_Portfolio">My Portfolio</a> · <code>Vue</code> · 14&nbsp;Dec&nbsp;2026<br>
-  <a href="https://github.com/rohannc/Expenso">Expenso</a> · <code>JavaScript</code> · 13&nbsp;Dec&nbsp;2026<br>
-  <a href="https://github.com/rohannc/Khoj-The_Ultimate_Guide-FrontEnd">Khoj The Ultimate Guide FrontEnd</a> · <code>Vue</code> · 07&nbsp;Oct&nbsp;2026
+  <a href="https://github.com/rohannc/My_Portfolio"><picture>
+    <source media="(max-width: 910px)" srcset="./assets/generated/push-1-mobile.svg">
+    <img src="./assets/generated/push-1.svg" alt="My Portfolio · Vue · Pushed 14 Dec 2026">
+  </picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/rohannc/Expenso"><picture>
+    <source media="(max-width: 910px)" srcset="./assets/generated/push-2-mobile.svg">
+    <img src="./assets/generated/push-2.svg" alt="Expenso · JavaScript · Pushed 13 Dec 2026">
+  </picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/rohannc/Khoj-The_Ultimate_Guide-FrontEnd"><picture>
+    <source media="(max-width: 910px)" srcset="./assets/generated/push-3-mobile.svg">
+    <img src="./assets/generated/push-3.svg" alt="Khoj The Ultimate Guide FrontEnd · Vue · Pushed 07 Oct 2026">
+  </picture></a>
 </p>
 
 <!-- recent-work:end -->
 
-<p align="center"><a href="https://github.com/rohannc?tab=repositories">All repositories ↗</a></p>
+<p align="center"><a href="https://github.com/rohannc?tab=repositories"><img src="./assets/badge-repositories.svg" alt="All repositories" height="34"></a></p>

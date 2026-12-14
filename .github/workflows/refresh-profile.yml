@@ -2,13 +2,14 @@ name: Refresh profile README
 
 on:
   schedule:
-    - cron: '23 4 * * 1'
+    - cron: '23 4 * * *'
   workflow_dispatch:
   push:
     branches: [main]
     paths:
       - '.github/workflows/refresh-profile.yml'
       - 'scripts/refresh_readme.py'
+      - 'scripts/profile_cards.py'
 
 permissions:
   contents: write
@@ -26,18 +27,18 @@ jobs:
       - uses: actions/checkout@v6
         with:
           ref: main
-      - name: Refresh README from GitHub
+      - name: Refresh stats and recent pushes
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 scripts/refresh_readme.py
       - name: Commit changes
         run: |
-          if git diff --quiet -- README.md; then
+          git add -- README.md assets/generated/
+          if git diff --cached --quiet; then
             echo "Profile README is already current."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- README.md
-          git commit -m "Refresh profile repository metadata"
+          git commit -m "Refresh coding stats and recent activity"
           git push origin HEAD:main

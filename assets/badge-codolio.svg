@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="101" height="34" viewBox="0 0 101 34">
+<svg xmlns="http://www.w3.org/2000/svg" width="98" height="38" viewBox="0 0 98 38">
   <title>Codolio</title>
-  <rect width="101" height="34" rx="10" fill="#5944a8"/>
-  <g transform="translate(9 6) scale(.92)" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-    <path d='m8 6-5 6 5 6m8-12 5 6-5 6m-3-13-2 14'/>
+  <rect width="98" height="38" rx="19" fill="#ffcec0"/>
+  <g transform="translate(10 7)" fill="none" stroke="#452654" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m7 6-5 6 5 6m10-12 5 6-5 6M14 3l-4 18"/>
   </g>
-  <text x="37" y="22" fill="#ffffff" font-family="system-ui, sans-serif" font-size="13" font-weight="650">Codolio</text>
+  <text x="37" y="24" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="650" fill="#452654">Codolio</text>
 </svg>

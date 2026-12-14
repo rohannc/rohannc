@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="204" viewBox="0 0 360 204" role="img" aria-labelledby="title">
+  <title id="title">1,824 problems solved · 28 contests · Longest streak of 287 days. Codolio snapshot · 13 Dec 2026</title>
+  <style>
+    svg {
+      --paper: #fff9ef; --rule: #e7d9c4; --ink: #123f42;
+      --copy: #314553; --accent: #ab3828; --mint: #0c6762; --tint: #ffe5c6;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --paper: #142326; --rule: #354547; --ink: #ffedcc;
+        --copy: #dfe7e5; --accent: #ff9c76; --mint: #8eded0; --tint: #49322a;
+      }
+    }
+    text { fill: var(--ink); font-weight: 700; letter-spacing: -.4px; }
+    .label { fill: var(--copy); font-weight: 550; letter-spacing: 0; }
+    .accent { fill: var(--accent); }
+    .icon { fill: none; stroke: var(--mint); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <rect x=".5" y=".5" width="359" height="203" rx="18" fill="var(--paper)" stroke="var(--rule)"/>
+  <path d="M18 54h324M18 108h324M18 162h324" stroke="var(--rule)"/>
+  <g class="icon" transform="translate(18 14)"><path d="M7 6 1 13l6 7m12-14 6 7-6 7"/><path d="m8 13 3 3 6-7" stroke="var(--accent)"/></g>
+  <text class="label" x="57" y="33" font-size="17">Problems solved</text>
+  <text x="341" y="35" font-size="24" text-anchor="end">1,824</text>
+  <g class="icon" transform="translate(18 68)"><path d="M5 24V3m0 2c7-6 10 5 17-1v11c-7 6-10-5-17 1z" fill="var(--tint)"/><path d="M2 24h7" stroke="var(--accent)"/></g>
+  <text class="label" x="57" y="87" font-size="17">Contests</text>
+  <text x="341" y="89" font-size="24" text-anchor="end">28</text>
+  <g class="icon" transform="translate(18 122)"><path d="M11 1q1 6-4 10l-1-4C-3 27 27 31 22 10l-3 4Q19 7 11 1Z" fill="var(--tint)" stroke="var(--accent)"/><path d="M13 14q-8 10 0 10t0-10" fill="var(--accent)" stroke="none"/></g>
+  <text class="label" x="57" y="141" font-size="17">Longest streak</text>
+  <text x="341" y="143" font-size="24" text-anchor="end">287<tspan font-size="16"> days</tspan></text>
+  <text x="180" y="188" text-anchor="middle" font-size="15" class="label"><tspan class="accent" font-weight="650">Codolio</tspan> snapshot · 13 Dec 2026</text>
+</svg>

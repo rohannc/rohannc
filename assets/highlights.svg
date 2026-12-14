@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="158" viewBox="0 0 800 158" role="img" aria-labelledby="title">
+  <title id="title">Academic and competition highlights</title>
+  <style>
+    svg {
+      --paper: #fff9ef;
+      --rule: #e7d9c4;
+      --ink: #123f42;
+      --copy: #314553;
+      --accent: #ab3828;
+      --mint: #0c6762;
+      --tint: #ffe5c6;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --paper: #142326;
+        --rule: #354547;
+        --ink: #ffedcc;
+        --copy: #dfe7e5;
+        --accent: #ff9c76;
+        --mint: #8eded0;
+        --tint: #49322a;
+      }
+    }
+    text { fill: var(--copy); font-weight: 450; font-size: 18px; }
+    .title { fill: var(--ink); font-weight: 700; font-size: 20px; letter-spacing: -.4px; }
+    .accent { fill: var(--accent); font-weight: 650; }
+    .label { fill: var(--mint); font-weight: 650; font-size: 16px; }
+    .icon { fill: none; stroke: var(--mint); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <rect x=".5" y=".5" width="799" height="157" rx="18" fill="var(--paper)" stroke="var(--rule)"/>
+  <path d="M334 18v56M24 92h752" stroke="var(--rule)"/>
+  <g class="icon" transform="translate(75 30)">
+    <path d="M4 6 16 1l12 5v9q0 9-12 16Q4 24 4 15Z"/>
+    <path fill="var(--tint)" stroke="var(--accent)" d="m16 7 2.4 5 5.6.8-4 4 1 5.5-5-2.6-5 2.6 1-5.5-4-4 5.6-.8z"/>
+  </g>
+  <g class="icon" transform="translate(421 30)">
+    <path d="M1 12 16 5l15 7-15 7ZM7 15v8q9 6 18 0v-8"/>
+    <path stroke="var(--accent)" d="m16 12 14 6v7m0-2-2 4"/>
+  </g>
+  <g class="icon" transform="translate(130 109)">
+    <path d="M7 4h18v6q0 9-9 12-9-3-9-12ZM7 7H2q0 9 7 9m16-9h5q0 9-7 9M16 22v6m-6 1h12"/>
+    <path stroke="var(--accent)" d="m13 12 2 2 4-5"/>
+  </g>
+  <text x="125" y="42" class="title">State rank <tspan class="accent">17</tspan></text>
+  <text x="125" y="67">WBJECA 2024</text>
+  <text x="471" y="42" class="title">MCA · Jadavpur University</text>
+  <text x="471" y="67">CGPA <tspan class="accent">8.70</tspan></text>
+  <text x="180" y="131"><tspan class="accent">First place</tspan> in Error 404, Eureka and Sherlocked (team event)</text>
+</svg>

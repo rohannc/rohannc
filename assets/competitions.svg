@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="656" viewBox="0 0 800 656" role="img" aria-labelledby="title">
+  <title id="title">Competition results</title>
+  <style>
+    svg {
+      --paper: #fff9ef;
+      --rule: #e7d9c4;
+      --ink: #123f42;
+      --copy: #314553;
+      --accent: #ab3828;
+      --mint: #0c6762;
+      --tint: #ffe5c6;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --paper: #142326;
+        --rule: #354547;
+        --ink: #ffedcc;
+        --copy: #dfe7e5;
+        --accent: #ff9c76;
+        --mint: #8eded0;
+        --tint: #49322a;
+      }
+    }
+    text { fill: var(--copy); font-weight: 450; font-size: 18px; }
+    .title { fill: var(--ink); font-weight: 700; font-size: 20px; letter-spacing: -.4px; }
+    .accent { fill: var(--accent); font-weight: 650; }
+    .label { fill: var(--mint); font-weight: 650; font-size: 16px; }
+    .icon { fill: none; stroke: var(--mint); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <rect x=".5" y=".5" width="799" height="655" rx="18" fill="var(--paper)" stroke="var(--rule)"/>
+  <path d="M151 16v624M409 16v624" stroke="var(--rule)"/>
+  <text x="24" y="31" class="label">Result</text>
+  <text x="176" y="31" class="label">Event</text>
+  <text x="433" y="31" class="label">Host</text>
+  <path transform="translate(0 48)" d="M20 0h760" stroke="var(--rule)"/>
+  <g transform="translate(0 48)">
+    <g class="icon" transform="translate(24 25)"><path d="m7 13-3 12 6-3 6 3-3-12"/><circle cx="10" cy="9" r="8" stroke="var(--accent)" fill="var(--tint)"/></g>
+    <text x="55" y="44" class="accent">1st</text>
+    <text x="176" y="33" class="title">Error 404</text>
+    <text x="176" y="57">Envision 2k25</text>
+    <text x="433" y="32">Ramakrishna Mission Residential</text>
+    <text x="433" y="55">College (Autonomous), Narendrapur</text>
+  </g>
+  <path transform="translate(0 124)" d="M20 0h760" stroke="var(--rule)"/>
+  <g transform="translate(0 124)">
+    <g class="icon" transform="translate(24 25)"><path d="m7 13-3 12 6-3 6 3-3-12"/><circle cx="10" cy="9" r="8" stroke="var(--accent)" fill="var(--tint)"/></g>
+    <text x="55" y="44" class="accent">1st</text>
+    <text x="176" y="33" class="title">Eureka</text>
+    <text x="176" y="57">Mystery solving</text>
+    <text x="433" y="32">Ramakrishna Mission Vivekananda</text>
+    <text x="433" y="55">Centenary College, Rahara</text>
+  </g>
+  <path transform="translate(0 200)" d="M20 0h760" stroke="var(--rule)"/>
+  <g transform="translate(0 200)">
+    <g class="icon" transform="translate(24 25)"><path d="m7 13-3 12 6-3 6 3-3-12"/><circle cx="10" cy="9" r="8" stroke="var(--accent)" fill="var(--tint)"/></g>
+    <text x="55" y="44" class="accent">Team 1st</text>
+    <text x="176" y="33" class="title">Sherlocked</text>
+    <text x="176" y="57">Srijan ’25</text>
+    <text x="433" y="44">Jadavpur University</text>
+  </g>
+  <path transform="translate(0 276)" d="M20 0h760" stroke="var(--rule)"/>
+  <g transform="translate(0 276)">
+    <g class="icon" transform="translate(24 25)"><path d="m7 13-3 12 6-3 6 3-3-12"/><circle cx="10" cy="9" r="8" stroke="var(--accent)" fill="var(--tint)"/></g>
+    <text x="55" y="44" class="accent">3rd</text>
+    <text x="176" y="33" class="title">The Turing Show</text>
+    <text x="176" y="57">Perceptron 2025</text>
+    <text x="433" y="32">Ramakrishna Mission Vivekananda</text>
+    <text x="433" y="55">Educational and Research Institute</text>
+  </g>
+  <path transform="translate(0 352)" d="M20 0h760" stroke="var(--rule)"/>
+  <g transform="translate(0 352)">
+    <g class="icon" transform="translate(24 25)"><path d="m7 13-3 12 6-3 6 3-3-12"/><circle cx="10" cy="9" r="8" stroke="var(--accent)" fill="var(--tint)"/></g>
+    <text x="55" y="44" class="accent">3rd</text>
+    <text x="176" y="33" class="title">CodeCrafter</text>
+    <text x="176" y="57">IgniteX 1.0</text>
+    <text x="433" y="32">International Management Institute,</text>
+    <text x="433" y="55">Kolkata</text>
+  </g>
+  <path transform="translate(0 428)" d="M20 0h760" stroke="var(--rule)"/>
+  <g transform="translate(0 428)">
+    <g class="icon" transform="translate(24 25)"><path d="m7 13-3 12 6-3 6 3-3-12"/><circle cx="10" cy="9" r="8" stroke="var(--accent)" fill="var(--tint)"/></g>
+    <text x="55" y="44" class="accent">3rd</text>
+    <text x="176" y="33" class="title">Rahasyabhedi</text>
+    <text x="176" y="57">Nirdesh Tech Fest 2024</text>
+    <text x="433" y="32">Ramakrishna Mission Vivekananda</text>
+    <text x="433" y="55">Centenary College, Rahara</text>
+  </g>
+  <path transform="translate(0 504)" d="M20 0h760" stroke="var(--rule)"/>
+  <g transform="translate(0 504)">
+    <text x="24" y="44" class="accent">Finalist</text>
+    <text x="176" y="44" class="title">Doubleslash 3.0</text>
+    <text x="433" y="44">IEEE Jadavpur University</text>
+  </g>
+  <path transform="translate(0 580)" d="M20 0h760" stroke="var(--rule)"/>
+  <g transform="translate(0 580)">
+    <text x="24" y="44" class="accent">Participant</text>
+    <text x="176" y="44" class="title">Code Mania V1.0</text>
+    <text x="433" y="44">Vidyasagar College, Kolkata</text>
+  </g>
+</svg>

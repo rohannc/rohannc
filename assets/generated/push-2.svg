@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="68" viewBox="0 0 800 68" role="img" aria-labelledby="title">
+  <title id="title">Expenso · JavaScript · Pushed 13 Dec 2026</title>
+  <style>
+    svg {
+      --paper: #fff9ef; --rule: #e7d9c4; --ink: #123f42;
+      --copy: #314553; --accent: #ab3828; --mint: #0c6762; --tint: #ffe5c6;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --paper: #142326; --rule: #354547; --ink: #ffedcc;
+        --copy: #dfe7e5; --accent: #ff9c76; --mint: #8eded0; --tint: #49322a;
+      }
+    }
+    text { fill: var(--ink); font-weight: 700; letter-spacing: -.4px; }
+    .label { fill: var(--copy); font-weight: 550; letter-spacing: 0; }
+    .accent { fill: var(--accent); }
+    .icon { fill: none; stroke: var(--mint); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <rect x=".5" y=".5" width="799" height="67" rx="18" fill="var(--paper)" stroke="var(--rule)"/>
+  <g class="icon" transform="translate(23 20)">
+    <path d="M23 22H7a4 4 0 0 0-4 4V6q0-4 4-4h16v20Zm0 0v5h-3M3 26q0 2 4 2h3"/>
+    <path d="M10 2v12l4-3 4 3V2" fill="var(--tint)" stroke="var(--accent)"/>
+  </g>
+  <text x="66" y="41" font-size="20">Expenso</text>
+  <circle cx="475" cy="35" r="5" fill="#eab931"/>
+  <text x="488" y="40" font-size="16" class="label">JavaScript</text>
+  <g class="icon" transform="translate(610 25)">
+    <rect x="1" y="3" width="16" height="15" rx="3"/><path d="M1 8h16M5 1v4m8-4v4"/>
+  </g>
+  <text x="637" y="40" class="label" font-size="16">13 Dec 2026</text>
+  <g class="icon" transform="translate(763 27)">
+    <path d="M1 14 14 1M3 1h11v11" stroke="var(--accent)"/>
+  </g>
+</svg>
