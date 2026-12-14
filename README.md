@@ -1,15 +1,17 @@
 <h1 align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/bengaluru.png">
-    <img src="./assets/bengaluru.svg" width="1080" alt="Rohan Chakraborty">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/kolkata.png">
+    <img src="./assets/kolkata.svg" width="1080" alt="নমস্কার, আমি Rohan Chakraborty">
   </picture>
 </h1>
 
-<p align="center"><strong>Software Engineer at Visa &nbsp; · &nbsp; Bengaluru, India</strong></p>
-
 <p align="center">
-  I build AI agents with Python, LangGraph and MCP to automate software delivery.<br>
-  After hours, I enjoy coding contests and solving mysteries.
+  <picture>
+    <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/bio-mobile-dark.svg">
+    <source media="(max-width: 620px)" srcset="./assets/bio-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/bio-dark.svg">
+    <img src="./assets/bio-light.svg" alt="Software Engineer at Visa in Bengaluru, India. I build AI agents with Python, LangGraph and MCP to automate software delivery. After hours, I enjoy coding contests and solving mysteries.">
+  </picture>
 </p>
 
 <p align="center">
