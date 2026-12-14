@@ -1,147 +1,172 @@
-<!-- Header: name -->
 <h1 align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-hero-dark.svg">
-    <img src="./assets/profile-hero-light.svg" alt="Rohan Chakraborty" width="960">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/bengaluru.png">
+    <img src="./assets/bengaluru.svg" width="1080" alt="Rohan Chakraborty">
   </picture>
 </h1>
 
-<!-- Header: bio -->
-<p align="center"><strong>I build web apps and APIs, and explore applied machine learning.</strong></p>
-<p align="center">MCA, Jadavpur University &nbsp;·&nbsp; CGPA 8.70 &nbsp;·&nbsp; Kolkata, India</p>
+<p align="center"><strong>Software Engineer at Visa &nbsp; · &nbsp; Bengaluru, India</strong></p>
 
-<!-- Header: profile links -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/rohannc"><img src="./assets/badge-linkedin.svg" height="39" alt="LinkedIn"></a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/rohannc?tab=repositories"><img src="./assets/badge-repositories.svg" height="39" alt="GitHub repositories"></a>
-  &nbsp;&nbsp;
-  <a href="mailto:chakrabortyrohan.abc01@gmail.com"><img src="./assets/badge-email.svg" height="39" alt="Email"></a>
+  I build AI agents with Python, LangGraph and MCP to automate software delivery.<br>
+  After hours, I enjoy coding contests and solving mysteries.
 </p>
 
-## Selected work
+<p align="center">
+  <a href="https://rohanch.netlify.app/"><img src="./assets/portfolio.svg" alt="Portfolio" height="32"></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/rohanchakraborty0108/"><img src="./assets/connect.svg" alt="LinkedIn" height="32"></a>
+  &nbsp;
+  <a href="mailto:chakrabortyrohan.abc01@gmail.com"><img src="./assets/mail.svg" alt="Email" height="32"></a>
+</p>
+
+<h2 align="center"><img src="./assets/work.svg" width="28" height="28" align="absmiddle" alt=""> &nbsp;Selected projects</h2>
 
 <!-- featured:start -->
 
-<h3><a href="https://github.com/rohannc/FinalYearProject_DeepFakeImageDetection">Deepfake Image Detection</a></h3>
-<p>A Python and Flask application that pairs a deep-learning classifier with Error Level Analysis to inspect potentially manipulated images.<br>GitHub · <code>HTML</code></p>
+<p align="center">
+  <a href="https://github.com/rohannc/FinalYearProject_DeepFakeImageDetection"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/deepfake.png">
+    <img src="./assets/deepfake.svg" width="242" alt="Deepfake detection repository">
+  </picture></a>
+  &nbsp;
+  <a href="https://github.com/rohannc/Khoj-The_Ultimate_Guide"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/khoj.png">
+    <img src="./assets/khoj.svg" width="242" alt="Khoj repository">
+  </picture></a>
+  &nbsp;
+  <a href="https://github.com/rohannc/Binary-Hackathon-2025"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/eleven.png">
+    <img src="./assets/eleven.svg" width="242" alt="The Eleven repository">
+  </picture></a>
+</p>
 
-<h3><a href="https://github.com/rohannc/CardiovascularDiseaseAPI">Cardiovascular Disease API</a></h3>
-<p>A Flask API that serves predictions from a cardiovascular disease model.<br>GitHub · <code>Jupyter Notebook</code></p>
+<div align="center">
+<details>
+<summary>Project notes and repository details</summary>
 
-<h3><a href="https://github.com/rohannc/Binary-Hackathon-2025">The Eleven</a></h3>
-<p>Our Binary Hackathon project uses cricket statistics and Gemma to calculate player credits for a fantasy cricket app, served through Flask.<br>GitHub · <code>HTML</code></p>
+<p><strong><a href="https://github.com/rohannc/FinalYearProject_DeepFakeImageDetection">Deepfake detection</a></strong><br>I built the image forensics workflow and integrated it with the frontend. Error Level Analysis lets users inspect compression differences alongside the model’s prediction.<br><sub>Primary language on GitHub · <code>HTML</code></sub></p>
+
+<p><strong><a href="https://github.com/rohannc/Khoj-The_Ultimate_Guide">Khoj</a></strong><br>I built a Spring Boot API and Vue interface for patients, doctors and clinics to manage appointments, prescriptions and medical records.<br><sub>Primary language on GitHub · <code>Java</code></sub></p>
+
+<p><strong><a href="https://github.com/rohannc/Binary-Hackathon-2025">The Eleven</a></strong><br>For the Binary hackathon, our team used Gemma to estimate fantasy cricket player credits from recent match statistics and served them through Flask.<br><sub>Primary language on GitHub · <code>HTML</code></sub></p>
+
+</details>
+</div>
 
 <!-- featured:end -->
 
+<h2 align="center"><img src="./assets/stack.svg" width="28" height="28" align="absmiddle" alt=""> &nbsp;Technical toolkit</h2>
+
+<p align="center"><strong>Languages</strong></p>
+<p align="center">
+  <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" alt="Python" title="Python">
+  &nbsp;&nbsp;
+  <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/java/java-original.svg" alt="Java" title="Java">
+  &nbsp;&nbsp;
+  <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/c/c-original.svg" alt="C" title="C">
+  &nbsp;&nbsp;
+  <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++">
+  &nbsp;&nbsp;
+  <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript">
+  &nbsp;&nbsp;
+  <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/kotlin/kotlin-original.svg" alt="Kotlin" title="Kotlin">
+</p>
+
+<p align="center"><strong>Web &amp; APIs</strong></p>
+<p align="center">
+  <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vuejs/vuejs-original.svg" alt="Vue" title="Vue">
+  &nbsp;&nbsp;
+  <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" alt="React" title="React">
+  &nbsp;&nbsp;
+  <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" title="Tailwind CSS">
+  &nbsp;&nbsp;
+  <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/flask/flask-original.svg" alt="Flask" title="Flask">
+  &nbsp;&nbsp;
+  <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/spring/spring-original.svg" alt="Spring Boot" title="Spring Boot">
+  &nbsp;&nbsp;
+  <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js">
+</p>
+
+<p align="center"><strong>Machine learning &amp; data</strong></p>
+<p align="center">
+  <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy">
+  &nbsp;&nbsp;
+  <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pandas/pandas-original.svg" alt="pandas" title="pandas">
+  &nbsp;&nbsp;
+  <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" title="scikit-learn">
+  &nbsp;&nbsp;
+  <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" title="TensorFlow">
+  &nbsp;&nbsp;
+  <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/opencv/opencv-original.svg" alt="OpenCV" title="OpenCV">
+  &nbsp;&nbsp;
+  <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/jupyter/jupyter-original.svg" alt="Jupyter" title="Jupyter">
+</p>
+
+<p align="center"><strong>Databases &amp; tools</strong></p>
+<p align="center">
+  <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL">
+  &nbsp;&nbsp;
+  <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL">
+  &nbsp;&nbsp;
+  <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/docker/docker-original.svg" alt="Docker" title="Docker">
+  &nbsp;&nbsp;
+  <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" alt="Git" title="Git">
+  &nbsp;&nbsp;
+  <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code">
+  &nbsp;&nbsp;
+  <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postman/postman-original.svg" alt="Postman" title="Postman">
+</p>
+
+<h2 align="center"><img src="./assets/trophy.svg" width="28" height="28" align="absmiddle" alt=""> &nbsp;Problem solving</h2>
+
+<!-- coding:start -->
+
+<p align="center"><strong>1,824</strong> problems solved &nbsp; · &nbsp; <strong>28</strong> contests &nbsp; · &nbsp; <strong>287</strong> days in my longest streak<br>
+  <sub>Codolio snapshot · 13 Dec 2026</sub>
+</p>
+
+<!-- coding:end -->
+
+<p align="center">
+  <a href="https://leetcode.com/u/rohanch0108003/">LeetCode</a> &nbsp; · &nbsp;
+  <a href="https://codolio.com/profile/Rohann">Codolio</a> &nbsp; · &nbsp;
+  <a href="https://www.geeksforgeeks.org/user/rohannju/">GeeksforGeeks</a>
+</p>
+
+<p align="center">
+  <strong>State rank 17</strong> in WBJECA 2024 &nbsp; · &nbsp; <strong>MCA</strong> from Jadavpur University, CGPA 8.70<br>
+  First place in Error 404, Eureka and the team event Sherlocked.
+</p>
+
+<div align="center">
 <details>
-<summary>Recent repository activity</summary>
+<summary>Competition results</summary>
+
+| Result | Event | Host |
+|:--|:--|:--|
+| 1st | Error 404 · Envision 2k25 | Ramakrishna Mission Residential College (Autonomous), Narendrapur |
+| 1st | Eureka · Mystery solving | Ramakrishna Mission Vivekananda Centenary College, Rahara |
+| Team 1st | Sherlocked · Srijan ’25 | Jadavpur University |
+| 3rd | The Turing Show · Perceptron 2025 | Ramakrishna Mission Vivekananda Educational and Research Institute |
+| 3rd | CodeCrafter · IgniteX 1.0 | International Management Institute, Kolkata |
+| 3rd | Rahasyabhedi · Nirdesh Tech Fest 2024 | Ramakrishna Mission Vivekananda Centenary College, Rahara |
+| Finalist | Doubleslash 3.0 | IEEE Jadavpur University |
+| Participant | Code Mania V1.0 | Vidyasagar College, Kolkata |
+
+</details>
+</div>
+
+<h2 align="center"><img src="./assets/activity.svg" width="28" height="28" align="absmiddle" alt=""> &nbsp;Recent pushes</h2>
 
 <!-- recent-work:start -->
 
-<ul>
-<li><a href="https://github.com/rohannc/My_Portfolio">My_Portfolio</a> · <code>Vue</code> · <code>2026-12-14</code></li>
-<li><a href="https://github.com/rohannc/Expenso">Expenso</a> · <code>JavaScript</code> · <code>2026-12-13</code></li>
-<li><a href="https://github.com/rohannc/Khoj-The_Ultimate_Guide">Khoj-The_Ultimate_Guide</a> · <code>Java</code> · <code>2026-10-08</code></li>
-</ul>
+<p align="center">
+  <a href="https://github.com/rohannc/My_Portfolio">My Portfolio</a> · <code>Vue</code> · 2026-12-14<br>
+  <a href="https://github.com/rohannc/Expenso">Expenso</a> · <code>JavaScript</code> · 2026-12-13<br>
+  <a href="https://github.com/rohannc/Khoj-The_Ultimate_Guide-FrontEnd">Khoj The Ultimate Guide FrontEnd</a> · <code>Vue</code> · 2026-10-07
+</p>
 
 <!-- recent-work:end -->
 
-Dates show the latest push in UTC. [Browse all repositories ↗](https://github.com/rohannc?tab=repositories)
-
-</details>
-
-## Technical toolkit
-
-<p align="center"><strong>Languages</strong></p>
-
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" width="38" height="38" alt="" title="Python">
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/java/java-original.svg" width="38" height="38" alt="" title="Java">
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/c/c-original.svg" width="38" height="38" alt="" title="C">
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/cplusplus/cplusplus-original.svg" width="38" height="38" alt="" title="C++">
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg" width="38" height="38" alt="" title="JavaScript">
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/kotlin/kotlin-original.svg" width="38" height="38" alt="" title="Kotlin">
-</p>
-
-<p align="center">Python · Java · C · C++ · JavaScript · Kotlin</p>
-
-<p align="center"><strong>Web &amp; APIs</strong></p>
-
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vuejs/vuejs-original.svg" width="38" height="38" alt="" title="Vue">
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" width="38" height="38" alt="" title="React">
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/html5/html5-original.svg" width="38" height="38" alt="" title="HTML">
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/css3/css3-original.svg" width="38" height="38" alt="" title="CSS">
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/tailwindcss/tailwindcss-original.svg" width="38" height="38" alt="" title="Tailwind CSS">
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/flask/flask-original.svg" width="38" height="38" alt="" title="Flask">
-  &nbsp;&nbsp;
-  <img src="./assets/toolkit-rest.svg" width="38" height="38" alt="" title="REST">
-</p>
-
-<p align="center">Vue · React · HTML · CSS · Tailwind CSS · Flask · REST</p>
-
-<p align="center"><strong>Machine learning &amp; data</strong></p>
-
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pandas/pandas-original.svg" width="38" height="38" alt="" title="pandas">
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/numpy/numpy-original.svg" width="38" height="38" alt="" title="NumPy">
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/scikitlearn/scikitlearn-original.svg" width="38" height="38" alt="" title="scikit-learn">
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/jupyter/jupyter-original.svg" width="38" height="38" alt="" title="Jupyter">
-</p>
-
-<p align="center">pandas · NumPy · scikit-learn · Jupyter</p>
-
-<p align="center"><strong>Databases &amp; tools</strong></p>
-
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/mysql/mysql-original.svg" width="38" height="38" alt="" title="MySQL">
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg" width="38" height="38" alt="" title="PostgreSQL">
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" width="38" height="38" alt="" title="Git">
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vscode/vscode-original.svg" width="38" height="38" alt="" title="VS Code">
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postman/postman-original.svg" width="38" height="38" alt="" title="Postman">
-</p>
-
-<p align="center">MySQL · PostgreSQL · Git · VS Code · Postman</p>
-
-## Highlights
-
-- **WBJECA 2024** · State Rank **17** in the West Bengal MCA entrance exam
-- **Error 404** · 1st place, Envision 2k25
-- **Eureka** · 1st place, mystery-solving competition
-- **Sherlocked** · Team 1st place, Srijan ’25
-
-<details>
-<summary>Full competition record</summary>
-
-- **Error 404** · 1st place, Envision 2k25, Ramakrishna Mission Residential College (Autonomous), Narendrapur
-- **Eureka** · 1st place, Ramakrishna Mission Vivekananda Centenary College, Rahara
-- **Sherlocked** · Team 1st place, Srijan ’25, Jadavpur University
-- **The Turing Show** · 3rd place, Perceptron 2025, Ramakrishna Mission Vivekananda Educational and Research Institute
-- **CodeCrafter** · 3rd place, IgniteX 1.0, International Management Institute, Kolkata
-- **Rahasyabhedi** · 3rd place, Nirdesh Tech Fest 2024, Ramakrishna Mission Vivekananda Centenary College, Rahara
-- **Doubleslash 3.0** · Finalist, IEEE Jadavpur University, Kolkata
-- **Code Mania V1.0** · Participant, Vidyasagar College, Kolkata
-
-</details>
-
-### Competitive programming
-
-[LeetCode ↗](https://leetcode.com/u/rohanch0108003/) · [Codolio ↗](https://codolio.com/profile/Rohann) · [GeeksforGeeks ↗](https://www.geeksforgeeks.org/user/rohannju/)
+<p align="center"><a href="https://github.com/rohannc?tab=repositories">All repositories ↗</a></p>
