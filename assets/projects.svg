@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="330" viewBox="0 0 800 330" role="img" aria-labelledby="title">
+  <title id="title">Project descriptions</title>
+  <style>
+    svg {
+      --paper: #fff9ef;
+      --rule: #e7d9c4;
+      --ink: #123f42;
+      --copy: #314553;
+      --accent: #ab3828;
+      --mint: #0c6762;
+      --tint: #ffe5c6;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --paper: #142326;
+        --rule: #354547;
+        --ink: #ffedcc;
+        --copy: #dfe7e5;
+        --accent: #ff9c76;
+        --mint: #8eded0;
+        --tint: #49322a;
+      }
+    }
+    .title { fill: var(--ink); font-weight: 720; font-size: 20px; letter-spacing: -.4px; }
+    .body { fill: var(--copy); font-weight: 450; font-size: 18.5px; }
+    .focus { fill: var(--accent); font-weight: 650; }
+    .divider { fill: none; stroke: var(--rule); }
+    .icon { fill: none; stroke: var(--mint); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs>
+    <g id="scan" class="icon">
+      <path d="M2 10V5q0-3 3-3h5m12 0h5q3 0 3 3v5m0 12v5q0 3-3 3h-5m-12 0H5q-3 0-3-3v-5"/>
+      <path d="M8 13q8-11 16 0v5q0 6-8 8-8-2-8-8z" stroke-width="1.6"/>
+      <path d="M3 16h26" stroke="var(--accent)" stroke-width="2.5"/>
+    </g>
+    <g id="calendar" class="icon">
+      <rect x="2" y="5" width="28" height="25" rx="5"/>
+      <path d="M3 12h26M9 2v6m14-6v6"/>
+      <path d="M16 17v8m-4-4h8" stroke="var(--accent)" stroke-width="3"/>
+    </g>
+    <g id="cricket" class="icon">
+      <path d="M3 23 17 9l6 6L9 29q-1 1-2 0l-4-4q-1-1 0-2zm17-11 9-9M7 19l6 6"/>
+      <circle cx="25" cy="25" r="5" fill="var(--tint)" stroke="var(--accent)"/>
+      <path d="M22 21q4 2 6 8" stroke="var(--accent)" stroke-width="1.4"/>
+    </g>
+  </defs>
+  <rect x=".5" y=".5" width="799" height="329" rx="18" fill="var(--paper)" stroke="var(--rule)"/>
+  <path class="divider" d="M22 110h756M22 220h756M220 20v290"/>
+  <g class="title" text-anchor="middle">
+    <use href="#scan" x="94" y="21"/>
+    <text x="110" y="82" textLength="184" lengthAdjust="spacingAndGlyphs">Deepfake Detection</text>
+    <use href="#calendar" x="94" y="131"/>
+    <text x="110" y="192">Khoj</text>
+    <use href="#cricket" x="94" y="241"/>
+    <text x="110" y="302">The Eleven</text>
+  </g>
+  <g class="body">
+    <text x="245" y="36">I paired <tspan class="focus">Error Level Analysis</tspan> with a model’s</text>
+    <text x="245" y="61">prediction so users can inspect compression</text>
+    <text x="245" y="86">patterns for signs of image editing.</text>
+    <text x="245" y="146">I built a <tspan class="focus">Spring Boot</tspan> API and <tspan class="focus">Vue</tspan> dashboards</text>
+    <text x="245" y="171">for booking appointments, writing prescriptions</text>
+    <text x="245" y="196">and managing clinic schedules.</text>
+    <text x="245" y="256">Our fantasy cricket app uses <tspan class="focus">Gemma</tspan> to estimate</text>
+    <text x="245" y="281">player credits from recent match results. A <tspan class="focus">Flask</tspan> API</text>
+    <text x="245" y="306">serves the estimates as users build their teams.</text>
+  </g>
+</svg>

@@ -28,11 +28,12 @@
   </picture>
 </p>
 
-| Project | Description |
-|:---:|:---|
-| 🔍<br>**Deepfake Detection** | I built a view that shows **Error Level Analysis** alongside a model’s prediction, so users can inspect an image for signs of editing. |
-| 🏥<br>**Khoj** | I built a `Spring Boot` API and `Vue` dashboards where patients book appointments, doctors write prescriptions, and clinics manage schedules. |
-| 🏏<br>**The Eleven** | Our fantasy cricket app uses `Gemma` to estimate each player’s credit cost from recent match stats. A `Flask` API supplies those costs as users build their teams. |
+<p align="center">
+  <picture>
+    <source media="(max-width: 910px)" srcset="./assets/projects-mobile.svg">
+    <img src="./assets/projects.svg" alt="Deepfake Detection — I paired Error Level Analysis with a model’s prediction so users can inspect compression patterns for signs of image editing. Khoj — I built a Spring Boot API and Vue dashboards for booking appointments, writing prescriptions and managing clinic schedules. The Eleven — Our fantasy cricket app uses Gemma to estimate player credits from recent match results. A Flask API serves the estimates as users build their teams.">
+  </picture>
+</p>
 
 <p align="center">
   <picture>
@@ -41,7 +42,9 @@
   </picture>
 </p>
 
-<p align="center"><strong>Languages</strong></p>
+<p align="center">
+  <picture><img src="./assets/label-languages.svg" alt="Languages"></picture>
+</p>
 <p align="center">
   <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" alt="Python" title="Python">
   &nbsp;&nbsp;
@@ -56,7 +59,9 @@
   <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/kotlin/kotlin-original.svg" alt="Kotlin" title="Kotlin">
 </p>
 
-<p align="center"><strong>Web &amp; APIs</strong></p>
+<p align="center">
+  <picture><img src="./assets/label-web.svg" alt="Web &amp; APIs"></picture>
+</p>
 <p align="center">
   <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vuejs/vuejs-original.svg" alt="Vue" title="Vue">
   &nbsp;&nbsp;
@@ -74,7 +79,9 @@
   <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js">
 </p>
 
-<p align="center"><strong>Machine learning &amp; data</strong></p>
+<p align="center">
+  <picture><img src="./assets/label-data.svg" alt="Machine learning &amp; data"></picture>
+</p>
 <p align="center">
   <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy">
   &nbsp;&nbsp;
@@ -92,7 +99,9 @@
   <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/jupyter/jupyter-original.svg" alt="Jupyter" title="Jupyter">
 </p>
 
-<p align="center"><strong>Databases &amp; tools</strong></p>
+<p align="center">
+  <picture><img src="./assets/label-tools.svg" alt="Databases &amp; tools"></picture>
+</p>
 <p align="center">
   <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL">
   &nbsp;&nbsp;
