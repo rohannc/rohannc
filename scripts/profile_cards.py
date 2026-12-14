@@ -10,6 +10,24 @@ LANGUAGE_COLORS = {
     "TypeScript": "#528dd3",
 }
 
+# Inline paths keep the standalone cards independent of remote icon services.
+SOLVED_ICON = """    <rect x="0" y="2" width="25" height="21" rx="5" fill="var(--mint)"/>
+    <path d="m5 8 4 4-4 4m7 0h3" fill="none" stroke="var(--paper)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="21" cy="20" r="7.5" fill="#25ae87" stroke="var(--paper)" stroke-width="2"/>
+    <path d="m18 20 2 2 4-4.5" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>"""
+
+CONTESTS_ICON = """    <path d="M6 5H0q0 8 8 9M20 5h6q0 8-8 9M13 17v6" fill="none" stroke="var(--mint)" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M5 2h16v7c0 5-4 9-8 10-4-1-8-5-8-10z" fill="#f9b653"/>
+    <path d="M13 2h8v7c0 5-4 9-8 10z" fill="#f19442"/>
+    <path d="m13 4.5 1.6 3.2 3.6.5-2.6 2.5.6 3.5-3.2-1.7-3.2 1.7.6-3.5-2.6-2.5 3.6-.5z" fill="#75351c"/>
+    <rect x="4" y="1" width="18" height="2.5" rx="1.25" fill="#ffcf78"/>
+    <path d="M6 26v-1q0-3.5 4-3.5h6q4 0 4 3.5v1z" fill="var(--ink)"/>"""
+
+STREAK_ICON = """    <path d="M12-1C13 6 5 8 5 15Q3 13 3 10C-2 19 5 27 13 27C22 27 27 18 22 9Q22 13 19 14C21 8 17 2 12-1Z" fill="#ef6244"/>
+    <path d="M14 9C14 14 7 15 7 21a6 6 0 0 0 12 0C19 16 16 16 14 9Z" fill="#ffb343"/>
+    <path d="M13 18C13 21 10 21 10 24a3 3 0 0 0 6 0Q16 22 13 18Z" fill="#fff1b6"/>
+    <path d="M5 1Q5.5 4.5 9 5 5.5 5.5 5 9 4.5 5.5 1 5 4.5 4.5 5 1" fill="#f9b653"/>"""
+
 
 def card(title, width, height, contents):
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title">
@@ -40,9 +58,9 @@ def card(title, width, height, contents):
 def stats_card(title, counts, published, mobile):
     width = 360 if mobile else 800
     metrics = (
-        ("Problems solved", '<path d="M7 6 1 13l6 7m12-14 6 7-6 7"/><path d="m8 13 3 3 6-7" stroke="var(--accent)"/>'),
-        ("Contests", '<path d="M5 24V3m0 2c7-6 10 5 17-1v11c-7 6-10-5-17 1z" fill="var(--tint)"/><path d="M2 24h7" stroke="var(--accent)"/>'),
-        ("Longest streak", '<path d="M11 1q1 6-4 10l-1-4C-3 27 27 31 22 10l-3 4Q19 7 11 1Z" fill="var(--tint)" stroke="var(--accent)"/><path d="M13 14q-8 10 0 10t0-10" fill="var(--accent)" stroke="none"/>'),
+        ("Problems solved", SOLVED_ICON),
+        ("Contests", CONTESTS_ICON),
+        ("Longest streak", STREAK_ICON),
     )
     elements = []
     if mobile:
@@ -65,7 +83,7 @@ def stats_card(title, counts, published, mobile):
             label_at = f'x="{center}" y="96" font-size="18" text-anchor="middle"'
             count_at = f'x="{center}" y="73" font-size="33" text-anchor="middle"'
         elements.extend((
-            f'  <g class="icon" transform="translate({x} {y - 13})">{icon}</g>',
+            f'  <g transform="translate({x} {y - 13})">\n{icon}\n  </g>',
             f'  <text class="label" {label_at}>{label}</text>',
             f'  <text {count_at}>{value}</text>',
         ))

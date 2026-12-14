@@ -1,8 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="150" height="38" viewBox="0 0 150 38">
   <title>GeeksforGeeks</title>
   <rect width="150" height="38" rx="19" fill="#b9eadb"/>
-  <g transform="translate(10 7)" fill="none" stroke="#1d4446" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M11 9a5.25 5.25 0 1 0 .6 3H1m12-3a5.25 5.25 0 1 1-.6 3H23M11 12h2"/>
+  <!-- Logo source: https://media.geeksforgeeks.org/gfg-gg-logo.svg -->
+  <g transform="translate(7 12) scale(.47)">
+    <path fill="#2f8d46" transform="translate(-134.631 -1458.338)" d="M193.664,1471.966H169.257a9.748,9.748,0,0,1,17.129-5.146l3.55-3.57a14.77,14.77,0,0,0-25.724,8.716h-.085a14.77,14.77,0,0,0-25.724-8.716l3.55,3.57a9.748,9.748,0,0,1,17.129,5.146H134.674q-.043.565-.044,1.141a14.771,14.771,0,0,0,29.149,3.383h.778a14.769,14.769,0,0,0,29.149-3.383Q193.708,1472.531,193.664,1471.966ZM149.4,1482.855a9.749,9.749,0,0,1-9.151-6.385h18.3A9.75,9.75,0,0,1,149.4,1482.855Zm29.538,0a9.75,9.75,0,0,1-9.152-6.385h18.3A9.75,9.75,0,0,1,178.939,1482.855Z"/>
   </g>
-  <text x="37" y="24" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="650" fill="#1d4446">GeeksforGeeks</text>
+  <text x="39" y="24" textLength="101" lengthAdjust="spacingAndGlyphs" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="650" fill="#1d4446">GeeksforGeeks</text>
 </svg>
