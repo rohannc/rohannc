@@ -150,19 +150,20 @@
 <p align="center">
   <picture>
     <source media="(max-width: 910px)" srcset="./assets/highlights-mobile.svg">
-    <img src="./assets/highlights.svg" alt="State rank 17 in WBJECA 2024. MCA from Jadavpur University, CGPA 8.70. First place in Error 404, Eureka and the team event Sherlocked.">
+    <img src="./assets/highlights.svg" alt="State rank 17 in WBJECA 2024. MCA from Jadavpur University, CGPA 8.70. First place in Error 404, Eureka and Sherlocked ( Team Event ).">
   </picture>
 </p>
 
-<details align="center">
-  <summary><picture><img src="./assets/label-competitions.svg" alt="Competition results" align="middle"></picture></summary>
-  <p align="center">
-    <picture>
-      <source media="(max-width: 910px)" srcset="./assets/competitions-mobile.svg">
-      <img src="./assets/competitions.svg" alt="1st — Error 404 · Envision 2k25 — Ramakrishna Mission Residential College (Autonomous), Narendrapur. 1st — Eureka · Mystery solving — Ramakrishna Mission Vivekananda Centenary College, Rahara. Team 1st — Sherlocked · Srijan ’25 — Jadavpur University. 3rd — The Turing Show · Perceptron 2025 — Ramakrishna Mission Vivekananda Educational and Research Institute. 3rd — CodeCrafter · IgniteX 1.0 — International Management Institute, Kolkata. 3rd — Rahasyabhedi · Nirdesh Tech Fest 2024 — Ramakrishna Mission Vivekananda Centenary College, Rahara. Finalist — Doubleslash 3.0 — IEEE Jadavpur University. Participant — Code Mania V1.0 — Vidyasagar College, Kolkata.">
-    </picture>
-  </p>
-</details>
+<p align="center">
+  <picture><img src="./assets/label-competitions.svg" alt="Competition results"></picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 910px)" srcset="./assets/competitions-mobile.svg">
+    <img src="./assets/competitions.svg" alt="1st — Error 404 · Envision 2k25 — Ramakrishna Mission Residential College (Autonomous), Narendrapur. 1st — Eureka · Mystery solving — Ramakrishna Mission Vivekananda Centenary College, Rahara. 1st — Sherlocked ( Team Event ) · Srijan ’25 — Jadavpur University. 3rd — The Turing Show · Perceptron 2025 — Ramakrishna Mission Vivekananda Educational and Research Institute. 3rd — CodeCrafter · IgniteX 1.0 — International Management Institute, Kolkata. 3rd — Rahasyabhedi · Nirdesh Tech Fest 2024 — Ramakrishna Mission Vivekananda Centenary College, Rahara. Finalist — Doubleslash 3.0 — IEEE Jadavpur University. Participant — Code Mania V1.0 — Vidyasagar College, Kolkata.">
+  </picture>
+</p>
 
 <p align="center">
   <picture>

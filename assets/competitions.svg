@@ -54,8 +54,8 @@
   <path transform="translate(0 200)" d="M20 0h760" stroke="var(--rule)"/>
   <g transform="translate(0 200)">
     <g class="icon" transform="translate(24 25)"><path d="m7 13-3 12 6-3 6 3-3-12"/><circle cx="10" cy="9" r="8" stroke="var(--accent)" fill="var(--tint)"/></g>
-    <text x="55" y="44" class="accent">Team 1st</text>
-    <text x="176" y="33" class="title">Sherlocked</text>
+    <text x="55" y="44" class="accent">1st</text>
+    <text x="176" y="33" class="title" textLength="217" lengthAdjust="spacingAndGlyphs">Sherlocked ( Team Event )</text>
     <text x="176" y="57">Srijan ’25</text>
     <text x="433" y="44">Jadavpur University</text>
   </g>
