@@ -1,3 +1,4 @@
+<!-- Header: name -->
 <h1 align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-hero-dark.svg">
@@ -5,11 +6,17 @@
   </picture>
 </h1>
 
-<p align="center"><strong>Full-stack development · Applied machine learning</strong></p>
-<p align="center">MCA, Jadavpur University · CGPA 8.70 · Kolkata, India</p>
+<!-- Header: bio -->
+<p align="center"><strong>I build web apps and APIs, and explore applied machine learning.</strong></p>
+<p align="center">MCA, Jadavpur University &nbsp;·&nbsp; CGPA 8.70 &nbsp;·&nbsp; Kolkata, India</p>
+
+<!-- Header: profile links -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/rohannc">LinkedIn ↗</a> &nbsp;·&nbsp;
-  <a href="mailto:chakrabortyrohan.abc01@gmail.com">Email ↗</a>
+  <a href="https://www.linkedin.com/in/rohannc"><img src="./assets/badge-linkedin.svg" height="39" alt="LinkedIn"></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/rohannc?tab=repositories"><img src="./assets/badge-repositories.svg" height="39" alt="GitHub repositories"></a>
+  &nbsp;&nbsp;
+  <a href="mailto:chakrabortyrohan.abc01@gmail.com"><img src="./assets/badge-email.svg" height="39" alt="Email"></a>
 </p>
 
 ## Selected work
