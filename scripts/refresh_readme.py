@@ -11,10 +11,9 @@ from urllib.request import Request, urlopen
 
 OWNER = "rohannc"
 README = Path(__file__).resolve().parents[1] / "README.md"
-LEAD_PROJECT = "FinalYearProject_DeepFakeImageDetection"
 FEATURED = (
     (
-        LEAD_PROJECT,
+        "FinalYearProject_DeepFakeImageDetection",
         "Deepfake Image Detection",
         "A Python and Flask application that pairs a deep-learning classifier with Error Level Analysis to inspect potentially manipulated images.",
     ),
@@ -66,24 +65,14 @@ def featured_projects(repositories):
         repo = repositories[name]
         metadata = []
         if repo["language"]:
-            metadata.append(f"GitHub primary language · <code>{safe_text(repo['language'])}</code>")
+            metadata.append(f"GitHub · <code>{safe_text(repo['language'])}</code>")
         stars = repo["stargazers_count"]
         if stars:
             metadata.append(f"{stars} {'star' if stars == 1 else 'stars'}")
-        entry = f"<h3>{repo_link(repo, title)}</h3>\n<p>{safe_text(description)}</p>"
-        if name == LEAD_PROJECT:
-            entry += (
-                '\n<p align="center"><picture>'
-                '<source media="(prefers-color-scheme: light)" srcset="./assets/deepfake-pipeline-light.svg">'
-                '<img src="./assets/deepfake-pipeline.svg" width="780" '
-                'alt="Detection pipeline: image input, parallel model and forensic analysis, then a result.">'
-                '</picture></p>'
-                f'\n<p><strong>{repo_link(repo, "Explore the repository →")}</strong></p>'
-                '\n<p><code>Python</code> <code>Flask</code> <code>OpenCV</code></p>'
-            )
+        entry = f"<h3>{repo_link(repo, title)}</h3>\n<p>{safe_text(description)}"
         if metadata:
-            entry += "\n<p><sub>" + " · ".join(metadata) + "</sub></p>"
-        rows.append(entry)
+            entry += "<br>" + " · ".join(metadata)
+        rows.append(entry + "</p>")
     return "\n\n".join(rows)
 
 
@@ -97,14 +86,11 @@ def recent_work(repositories):
     rows = []
     for repo in recent:
         pushed = datetime.fromisoformat(repo["pushed_at"]).date().isoformat()
-        language = f"<br><code>{safe_text(repo['language'])}</code>" if repo["language"] else ""
-        rows.append(f'<tr><td>{repo_link(repo, repo["name"])}{language}</td><td>{pushed}</td></tr>')
+        language = f" · <code>{safe_text(repo['language'])}</code>" if repo["language"] else ""
+        rows.append(f'<li>{repo_link(repo, repo["name"])}{language} · <code>{pushed}</code></li>')
     if not rows:
         return "<p>No recent public repositories to show.</p>"
-    return (
-        '<table>\n<thead><tr><th scope="col">Repository</th><th scope="col">Last push (UTC)</th></tr></thead>\n'
-        "<tbody>\n" + "\n".join(rows) + "\n</tbody>\n</table>"
-    )
+    return "<ul>\n" + "\n".join(rows) + "\n</ul>"
 
 
 def replace_block(readme, name, content):

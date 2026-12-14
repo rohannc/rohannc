@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="292" viewBox="0 0 960 292" role="img" aria-labelledby="title">
+  <title id="title">Rohan Chakraborty</title>
+  <defs>
+    <linearGradient id="surface" x2="100%" y2="100%">
+      <stop stop-color="#101528"/>
+      <stop offset="1" stop-color="#182d38"/>
+    </linearGradient>
+    <linearGradient id="signal" x2="100%" y2="100%">
+      <stop stop-color="#c5a6ff"/>
+      <stop offset="1" stop-color="#76edcd"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 24V0h24" fill="none" stroke="#5f6b88" opacity=".3"/>
+    </pattern>
+    <clipPath id="panel"><rect x="1" y="1" width="958" height="290" rx="27"/></clipPath>
+  </defs>
+  <g clip-path="url(#panel)">
+    <path d="M0 0h960v292H0z" fill="url(#surface)"/>
+    <path d="M606 0h354v292H606z" fill="url(#grid)"/>
+    <g fill="none" stroke="url(#signal)" stroke-width="1.4">
+      <path d="M642 229 745 53h96L738 229z" opacity=".64"/>
+      <path d="M691 256 805 62h96L787 256z" opacity=".85"/>
+      <path d="M748 270 867 68h96L844 270z"/>
+    </g>
+    <path d="M56 222h531m-531 8h124" fill="none" stroke="#5f6b88" opacity=".62"/>
+    <path d="M57 222h123" fill="none" stroke="url(#signal)" stroke-width="2"/>
+    <g font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="78" font-weight="730" letter-spacing="-3">
+      <text x="52" y="116" fill="#f4f3ff">Rohan</text>
+      <text x="52" y="196" fill="url(#signal)">Chakraborty</text>
+    </g>
+    <text x="57" y="257" fill="#c0c9de" font-family="Consolas, monospace" font-size="20" letter-spacing="1">@rohannc</text>
+    <circle cx="745" cy="53" r="4" fill="#c5a6ff"/>
+    <circle cx="787" cy="256" r="4" fill="#76edcd"/>
+  </g>
+  <rect x="1" y="1" width="958" height="290" rx="27" fill="none" stroke="#5f6b88"/>
+</svg>
