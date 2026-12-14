@@ -1,8 +1,5 @@
 <h1 align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/kolkata.png">
-    <img src="./assets/kolkata.svg" width="1080" alt="Rohan Chakraborty">
-  </picture>
+  <img src="./assets/kolkata-sunset.png" width="1080" alt="Rohan Chakraborty — a yellow Kolkata taxi by the Hooghly at sunset, with Howrah Bridge in the background">
 </h1>
 
 <p align="center">
