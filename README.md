@@ -27,18 +27,15 @@
 <p align="center">
   <a href="https://github.com/rohannc/FinalYearProject_DeepFakeImageDetection"><picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/deepfake.png">
-    <img src="./assets/deepfake.svg" width="242" alt="Deepfake detection repository">
-  </picture></a>
+    <img src="./assets/deepfake.svg" width="242" alt="Deepfake detection repository"></picture></a>
   &nbsp;
   <a href="https://github.com/rohannc/Khoj-The_Ultimate_Guide"><picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/khoj.png">
-    <img src="./assets/khoj.svg" width="242" alt="Khoj repository">
-  </picture></a>
+    <img src="./assets/khoj.svg" width="242" alt="Khoj repository"></picture></a>
   &nbsp;
   <a href="https://github.com/rohannc/Binary-Hackathon-2025"><picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/eleven.png">
-    <img src="./assets/eleven.svg" width="242" alt="The Eleven repository">
-  </picture></a>
+    <img src="./assets/eleven.svg" width="242" alt="The Eleven repository"></picture></a>
 </p>
 
 <div align="center">
@@ -81,7 +78,10 @@
   &nbsp;&nbsp;
   <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" title="Tailwind CSS">
   &nbsp;&nbsp;
-  <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/flask/flask-original.svg" alt="Flask" title="Flask">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/flask/DBC3FF">
+    <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/flask/flask-original.svg" alt="Flask" title="Flask">
+  </picture>
   &nbsp;&nbsp;
   <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/spring/spring-original.svg" alt="Spring Boot" title="Spring Boot">
   &nbsp;&nbsp;
@@ -92,7 +92,10 @@
 <p align="center">
   <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy">
   &nbsp;&nbsp;
-  <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pandas/pandas-original.svg" alt="pandas" title="pandas">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/pandas/FFB79B">
+    <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pandas/pandas-original.svg" alt="pandas" title="pandas">
+  </picture>
   &nbsp;&nbsp;
   <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" title="scikit-learn">
   &nbsp;&nbsp;
@@ -107,7 +110,10 @@
 <p align="center">
   <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL">
   &nbsp;&nbsp;
-  <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/mysql/6CB8EC">
+    <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL">
+  </picture>
   &nbsp;&nbsp;
   <img width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/docker/docker-original.svg" alt="Docker" title="Docker">
   &nbsp;&nbsp;
@@ -162,9 +168,9 @@
 <!-- recent-work:start -->
 
 <p align="center">
-  <a href="https://github.com/rohannc/My_Portfolio">My Portfolio</a> · <code>Vue</code> · 2026-12-14<br>
-  <a href="https://github.com/rohannc/Expenso">Expenso</a> · <code>JavaScript</code> · 2026-12-13<br>
-  <a href="https://github.com/rohannc/Khoj-The_Ultimate_Guide-FrontEnd">Khoj The Ultimate Guide FrontEnd</a> · <code>Vue</code> · 2026-10-07
+  <a href="https://github.com/rohannc/My_Portfolio">My Portfolio</a> · <code>Vue</code> · 14&nbsp;Dec&nbsp;2026<br>
+  <a href="https://github.com/rohannc/Expenso">Expenso</a> · <code>JavaScript</code> · 13&nbsp;Dec&nbsp;2026<br>
+  <a href="https://github.com/rohannc/Khoj-The_Ultimate_Guide-FrontEnd">Khoj The Ultimate Guide FrontEnd</a> · <code>Vue</code> · 07&nbsp;Oct&nbsp;2026
 </p>
 
 <!-- recent-work:end -->

@@ -77,8 +77,7 @@ def featured_projects(repositories):
         cards.append(
             f'  <a href="{url}"><picture>\n'
             f'    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/{artwork}.png">\n'
-            f'    <img src="./assets/{artwork}.svg" width="242" alt="{safe_text(title)} repository">\n'
-            '  </picture></a>'
+            f'    <img src="./assets/{artwork}.svg" width="242" alt="{safe_text(title)} repository"></picture></a>'
         )
         metadata = []
         if repo["language"]:
@@ -108,7 +107,7 @@ def recent_work(repositories):
     recent = sorted(eligible, key=lambda repo: (repo["pushed_at"], repo["name"]), reverse=True)[:3]
     rows = []
     for repo in recent:
-        pushed = datetime.fromisoformat(repo["pushed_at"]).date().isoformat()
+        pushed = datetime.fromisoformat(repo["pushed_at"]).strftime("%d&nbsp;%b&nbsp;%Y")
         language = f" · <code>{safe_text(repo['language'])}</code>" if repo["language"] else ""
         label = repo["name"].replace("_", " ").replace("-", " ")
         rows.append(f'  <a href="{repo_url(repo)}">{safe_text(label)}</a>{language} · {pushed}')
