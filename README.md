@@ -1,7 +1,7 @@
 <h1 align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/kolkata.png">
-    <img src="./assets/kolkata.svg" width="1080" alt="নমস্কার, আমি Rohan Chakraborty">
+    <img src="./assets/kolkata.svg" width="1080" alt="Rohan Chakraborty">
   </picture>
 </h1>
 
