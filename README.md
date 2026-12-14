@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="./assets/kolkata-sunset.png" width="1080" alt="Rohan Chakraborty — a yellow Kolkata taxi by the Hooghly at sunset, with Howrah Bridge in the background">
+  <img src="./assets/kolkata-sketch.webp" width="1080" alt="Rohan Chakraborty — an ink and watercolor sketch of a yellow Kolkata taxi beside the Hooghly and Howrah Bridge">
 </h1>
 
 <p align="center">
