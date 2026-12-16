@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="154" viewBox="0 0 800 154" role="img" aria-labelledby="title">
-  <title id="title">1,824 problems solved · 28 contests · Longest streak of 287 days. Codolio snapshot · 13 Dec 2026</title>
+  <title id="title">1,824 problems solved · 28 contests · Longest streak of 287 days. Codolio snapshot · 15 Dec 2026</title>
   <style>
     svg {
       --paper: #fff9ef; --rule: #e7d9c4; --ink: #123f42;
@@ -45,5 +45,5 @@
   </g>
   <text class="label" x="667" y="96" font-size="18" text-anchor="middle">Longest streak</text>
   <text x="667" y="73" font-size="33" text-anchor="middle">287<tspan font-size="16"> days</tspan></text>
-  <text x="400" y="138" text-anchor="middle" font-size="15" class="label"><tspan class="accent" font-weight="650">Codolio</tspan> snapshot · 13 Dec 2026</text>
+  <text x="400" y="138" text-anchor="middle" font-size="15" class="label"><tspan class="accent" font-weight="650">Codolio</tspan> snapshot · 15 Dec 2026</text>
 </svg>

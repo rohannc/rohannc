@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="68" viewBox="0 0 800 68" role="img" aria-labelledby="title">
-  <title id="title">My Portfolio · Vue · Pushed 14 Dec 2026</title>
+  <title id="title">My Portfolio · Vue · Pushed 15 Dec 2026</title>
   <style>
     svg {
       --paper: #fff9ef; --rule: #e7d9c4; --ink: #123f42;
@@ -28,7 +28,7 @@
   <g class="icon" transform="translate(610 25)">
     <rect x="1" y="3" width="16" height="15" rx="3"/><path d="M1 8h16M5 1v4m8-4v4"/>
   </g>
-  <text x="637" y="40" class="label" font-size="16">14 Dec 2026</text>
+  <text x="637" y="40" class="label" font-size="16">15 Dec 2026</text>
   <g class="icon" transform="translate(763 27)">
     <path d="M1 14 14 1M3 1h11v11" stroke="var(--accent)"/>
   </g>
