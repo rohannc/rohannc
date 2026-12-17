@@ -131,7 +131,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 910px)" srcset="./assets/generated/coding-mobile.svg">
-    <img src="./assets/generated/coding.svg" alt="1,824 problems solved · 28 contests · Longest streak of 287 days. Codolio snapshot · 16 Dec 2026">
+    <img src="./assets/generated/coding.svg" alt="1,829 problems solved · 28 contests · Longest streak of 287 days. Codolio snapshot · 17 Dec 2026">
   </picture>
 </p>
 
@@ -177,14 +177,14 @@
 <p align="center">
   <a href="https://github.com/rohannc/My_Portfolio"><picture>
     <source media="(max-width: 910px)" srcset="./assets/generated/push-1-mobile.svg">
-    <img src="./assets/generated/push-1.svg" alt="My Portfolio · Vue · Pushed 16 Dec 2026">
+    <img src="./assets/generated/push-1.svg" alt="My Portfolio · Vue · Pushed 17 Dec 2026">
   </picture></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/rohannc/Expenso"><picture>
     <source media="(max-width: 910px)" srcset="./assets/generated/push-2-mobile.svg">
-    <img src="./assets/generated/push-2.svg" alt="Expenso · JavaScript · Pushed 14 Dec 2026">
+    <img src="./assets/generated/push-2.svg" alt="Expenso · JavaScript · Pushed 17 Dec 2026">
   </picture></a>
 </p>
 

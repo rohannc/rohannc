@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="204" viewBox="0 0 360 204" role="img" aria-labelledby="title">
-  <title id="title">1,824 problems solved · 28 contests · Longest streak of 287 days. Codolio snapshot · 16 Dec 2026</title>
+  <title id="title">1,829 problems solved · 28 contests · Longest streak of 287 days. Codolio snapshot · 17 Dec 2026</title>
   <style>
     svg {
       --paper: #fff9ef; --rule: #e7d9c4; --ink: #123f42;
@@ -26,7 +26,7 @@
     <path d="m18 20 2 2 4-4.5" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
   <text class="label" x="57" y="33" font-size="17">Problems solved</text>
-  <text x="341" y="35" font-size="24" text-anchor="end">1,824</text>
+  <text x="341" y="35" font-size="24" text-anchor="end">1,829</text>
   <g transform="translate(18 68)">
     <path d="M6 5H0q0 8 8 9M20 5h6q0 8-8 9M13 17v6" fill="none" stroke="var(--mint)" stroke-width="2.5" stroke-linejoin="round"/>
     <path d="M5 2h16v7c0 5-4 9-8 10-4-1-8-5-8-10z" fill="#f9b653"/>
@@ -45,5 +45,5 @@
   </g>
   <text class="label" x="57" y="141" font-size="17">Longest streak</text>
   <text x="341" y="143" font-size="24" text-anchor="end">287<tspan font-size="16"> days</tspan></text>
-  <text x="180" y="188" text-anchor="middle" font-size="15" class="label"><tspan class="accent" font-weight="650">Codolio</tspan> snapshot · 16 Dec 2026</text>
+  <text x="180" y="188" text-anchor="middle" font-size="15" class="label"><tspan class="accent" font-weight="650">Codolio</tspan> snapshot · 17 Dec 2026</text>
 </svg>
