@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="68" viewBox="0 0 800 68" role="img" aria-labelledby="title">
-  <title id="title">Expenso · JavaScript · Pushed 01 Jan 2027</title>
+  <title id="title">My Portfolio · Vue · Pushed 02 Jan 2027</title>
   <style>
     svg {
       --paper: #fff9ef; --rule: #e7d9c4; --ink: #123f42;
@@ -22,13 +22,13 @@
     <path d="M23 22H7a4 4 0 0 0-4 4V6q0-4 4-4h16v20Zm0 0v5h-3M3 26q0 2 4 2h3"/>
     <path d="M10 2v12l4-3 4 3V2" fill="var(--tint)" stroke="var(--accent)"/>
   </g>
-  <text x="66" y="41" font-size="20">Expenso</text>
-  <circle cx="475" cy="35" r="5" fill="#eab931"/>
-  <text x="488" y="40" font-size="16" class="label">JavaScript</text>
+  <text x="66" y="41" font-size="20">My Portfolio</text>
+  <circle cx="475" cy="35" r="5" fill="#42b883"/>
+  <text x="488" y="40" font-size="16" class="label">Vue</text>
   <g class="icon" transform="translate(610 25)">
     <rect x="1" y="3" width="16" height="15" rx="3"/><path d="M1 8h16M5 1v4m8-4v4"/>
   </g>
-  <text x="637" y="40" class="label" font-size="16">01 Jan 2027</text>
+  <text x="637" y="40" class="label" font-size="16">02 Jan 2027</text>
   <g class="icon" transform="translate(763 27)">
     <path d="M1 14 14 1M3 1h11v11" stroke="var(--accent)"/>
   </g>
